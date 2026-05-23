@@ -1,0 +1,20 @@
+role,trait_group,trait_name,id,priority,outcome_type,sample_overlap_flag,notes
+exposure,muscle_strength,Grip strength,,primary,,possible_UKB,Use strongest available handgrip GWAS. Do not call this clinical sarcopenia.
+exposure,muscle_strength,Low hand grip strength,,primary,,possible_UKB,Binary or low-grip GWAS if available.
+exposure,muscle_mass,Appendicular lean mass,,primary,,possible_UKB,Prefer appendicular lean mass or limb lean mass.
+exposure,muscle_mass,Fat-free mass,,secondary,,possible_UKB,Sensitivity exposure.
+exposure,physical_performance,Walking pace,,secondary,,possible_UKB,Physical performance proxy.
+outcome,liver_enzyme_primary,Alanine aminotransferase,,primary,continuous,possible_UKB,Example previously used by user may be ukb-d-30620_irnt; verify in OpenGWAS.
+outcome,liver_enzyme_primary,Aspartate aminotransferase,,primary,continuous,possible_UKB,Example previously used by user may be ukb-d-30650_irnt; verify in OpenGWAS.
+outcome,liver_enzyme_primary,Gamma-glutamyl transferase,,primary,continuous,possible_UKB,Example previously used by user may be ukb-d-30730_irnt; verify in OpenGWAS.
+outcome,liver_enzyme_primary,Alkaline phosphatase,,primary,continuous,possible_UKB,Verify exact OpenGWAS ID before use.
+outcome,steatosis_primary,NAFLD / MASLD,,primary,binary,prefer_non_UKB,Use FinnGen or other non-overlapping source if available.
+outcome,fibrosis_cirrhosis_secondary,Liver fibrosis,,secondary,binary,prefer_non_UKB,Use if available; otherwise omit.
+outcome,fibrosis_cirrhosis_secondary,Liver cirrhosis,,secondary,binary,prefer_non_UKB,Use if available; otherwise omit.
+outcome,cancer_exploratory,Hepatocellular carcinoma,,exploratory,binary,prefer_non_UKB,Exploratory only. Avoid broad liver/bile duct cancer as pure HCC.
+outcome,cancer_exploratory,Liver and intrahepatic bile duct cancer,,exploratory,binary,prefer_non_UKB,Broad endpoint; do not call pure HCC.
+mvmr_covariate,adiposity,BMI,,covariate,,possible_UKB,Main MVMR covariate.
+mvmr_covariate,diabetes,Type 2 diabetes,,covariate,,prefer_non_UKB,Optional MVMR covariate.
+mvmr_covariate,lipids,Triglycerides,,covariate,,possible_UKB,Optional MVMR covariate.
+mvmr_covariate,lipids,HDL cholesterol,,covariate,,possible_UKB,Optional MVMR covariate.
+mvmr_covariate,lipids,LDL cholesterol,,covariate,,possible_UKB,Optional MVMR covariate.

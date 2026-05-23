@@ -1,0 +1,1005 @@
+category,file_name,extension,file,variable,label,class,read_status,matched_text
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량 동승 횟수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부 - 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수 - 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부 - 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수 - 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부 - 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수 - 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD7_6,(성인) 1년간 타인의 음주로 인한 피해 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_31,1주일간 걷기 일수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_32,걷기 지속 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_33,걷기 지속 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_73,일_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_74,일_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_77,여가_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_78,여가_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_83,일_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_84,일_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_87,여가_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_88,여가_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_93,장소이동_신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE3_94,장소이동_신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE5_2,1주일간 유연성운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE8_1,평소 하루 앉아서 보내는 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE8_2,평소 하루 앉아서 보내는 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BH2_61,(성인) 2년간 암검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BM1_7,칫솔질 시기: 간식 후,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BM2_3,사용용품: 치간칫솔,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BP6_10,1년간 자살 생각 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BP6_2,1년간 자살 계획 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BP6_31,1년간 자살 시도 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BP7,1년간 정신문제 상담,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BP8,하루 평균 수면시간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS13,(성인) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DC2_ag,간암 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DC2_dg,간암 의사진단,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DC2_pr,간암 현재 유병여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DC2_pt,간암 치료 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK4_ag,간경변증 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK4_dg,간경변증 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK4_pr,간경변증 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK4_pt,간경변증 치료,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK8_ag,B형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK8_dg,B형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK8_pr,B형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK8_pt,B형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK9_ag,C형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK9_dg,C형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK9_pr,C형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DK9_pt,C형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,D_2_1,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,D_2_wk,최근2주간 불편감일수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,D_8_2_t,무릎강직 지속시간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,EC_wh,(취업자) 근로시간제,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,EC_wht_23,주당제 근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,EC_wht_5,변형근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,EC_wht_6,변형근로시간 : 기타상세,character,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,E_NWT,설문4:하루평균 근거리작업시간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_Bplt,혈소판,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HBfh1,B형간염 의사진단 여부(부),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HBfh2,B형간염 의사진단 여부(모),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HBfh3,B형간염 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HBsAg,B형간염표면항원(수치),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_Ualb,미세알부민,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_Ubil,요빌리루빈,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_alt,GPT,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_ast,GOT,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_cough2,연속 3개월이상 기침 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_fef25_75,노력성 호기 중간유량,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_fev1,1초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_fev1fvc,1초간 노력성 호기량 / 노력성 폐활량,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_fev1p,1초간 노력성 호기량(정상추정치와의 비율),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_fev6,6초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_fst,공복시간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_hcv,C형간염항체(수치),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_hepaB,B형간염표면항원 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_hepaC,C형간염 항체여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_sput2,연속 3개월이상 가래 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LQ1_mn,최근 1달간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LQ1_sb,최근 1달간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LQ2_ab,최근 1달간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LQ2_mn,최근 1달간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LQ4_18,(소아청소년) 활동제한 사유 : 경련/간질,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LW_br_dur,모유수유기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LW_br_mm,모유수유기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LW_br_yy,모유수유기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,MO4_00,최근 1년간 치과병의원 이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,OR1_2,1년간 구강검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,O_pain,최근 1년간 치통 경험유무,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,TH_deli_1,출산 이후 미역국 섭취 기간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,T_NQ_FIR,설문7:순간적 소음노출 경험,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,T_NQ_LS_T,설문6-1:작업장 외 소음노출 시간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,T_NQ_OCP_T,설문5-1:작업장 내 소음노출 기간,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,T_NQ_PH_T,설문4-1:이어폰 사용시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_FM_D1,조제분유수유기간1차,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_FM_D2,조제분유수유기간2차,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_MTM_D1,모유수유기간1차,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_MTM_D2,모유수유기간2차,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,mt_nontrt,연간미치료여부(병의원),numeric,read_as_sas7bdat,label
+liver_function,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,npins,민간의료보험가입여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량 동승 횟수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부 - 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수 - 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부 - 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수 - 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부 - 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수 - 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD7_6,(성인) 1년간 타인의 음주로 인한 피해 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_31,1주일간 걷기 일수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_32,걷기 지속 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_33,걷기 지속 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_73,일_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_74,일_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_77,여가_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_78,여가_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_83,일_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_84,일_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_87,여가_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_88,여가_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_93,장소이동_신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE3_94,장소이동_신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE5_2,1주일간 유연성운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE8_1,평소 하루 앉아서 보내는 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE8_2,평소 하루 앉아서 보내는 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BH2_61,(성인) 2년간 암검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BM1_7,칫솔질 시기: 간식 후,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BM2_3,사용용품: 치간칫솔,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BP6_10,1년간 자살 생각,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BP6_2,1년간 자살 계획,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BP6_31,1년간 자살 시도,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BP7,1년간 정신문제 상담,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BP8,하루 평균 수면시간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS13,(성인) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DC2_ag,간암 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DC2_dg,간암 의사진단,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DC2_pr,간암 현재 유병여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DC2_pt,간암 치료 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK4_ag,간경변증 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK4_dg,간경변증 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK4_pr,간경변증 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK4_pt,간경변증 치료,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK8_ag,B형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK8_dg,B형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK8_pr,B형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK8_pt,B형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK9_ag,C형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK9_dg,C형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK9_pr,C형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DK9_pt,C형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,D_2_1,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,D_2_wk,최근2주간 불편감일수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,D_8_2_t,무릎강직 지속시간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,EC_wh,(취업자) 근로시간제,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,EC_wht_23,주당제 근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,EC_wht_5,변형근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,EC_wht_6,변형근로시간 : 기타상세,character,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,E_NWT,설문4:하루평균 근거리작업시간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_Bplt,혈소판,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HBfh1,B형간염 의사진단 여부(부),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HBfh2,B형간염 의사진단 여부(모),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HBfh3,B형간염 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HBsAg,B형간염표면항원(수치),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_Ubil,요빌리루빈,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_alt,GPT,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_ast,GOT,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_cough2,연속 3개월이상 기침 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_fef25_75,노력성 호기 중간유량,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_fev1,1초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_fev1fvc,1초간 노력성 호기량 / 노력성 폐활량,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_fev1p,1초간 노력성 호기량(정상추정치와의 비율),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_fev6,6초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_fst,공복시간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_hav,A형간염항체(수치),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_hcv,C형간염항체(수치),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_hepaA,A형간염항체 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_hepaB,B형간염표면항원 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_hepaC,C형간염 항체여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_sput2,연속 3개월이상 가래 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LQ1_mn,최근 1달간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LQ1_sb,최근 1달간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LQ2_ab,최근 1달간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LQ2_mn,최근 1달간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LQ4_18,(소아청소년) 활동제한 사유 : 경련/간질,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LW_br_dur,모유수유기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LW_br_mm,모유수유기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LW_br_yy,모유수유기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,MO10_1,연간 외래진료 경험,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,MO10_3,의사의 충분한 진료시간 경험,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,MO4_00,최근 1년간 치과병의원 이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,OR1_2,1년간 구강검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,O_pain,최근 1년간 치통 경험유무,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,TH_deli_1,출산 이후 미역국 섭취 기간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,T_NQ_FIR,설문7:순간적 소음노출 경험,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,T_NQ_LS_T,설문6-1:작업장 외 소음노출 시간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,T_NQ_OCP_T,설문5-1:작업장 내 소음노출 기간,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,T_NQ_PH_T,설문4-1:이어폰 사용시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_FM_D1,조제분유수유기간1차,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_FM_D2,조제분유수유기간2차,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_MTM_D1,모유수유기간1차,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_MTM_D2,모유수유기간2차,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,mt_nontrt,연간미충족의료율(병의원),numeric,read_as_sas7bdat,label
+liver_function,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,npins,민간의료보험가입여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,AC1_yr,1년간 손상 발생여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량 동승 횟수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부 - 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수 - 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부 - 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수 - 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부 - 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수 - 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD7_6,(성인) 1년간 타인의 음주로 인한 피해 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_31,1주일간 걷기 일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_32,걷기 지속 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_33,걷기 지속 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_73,일_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_74,일_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_77,여가_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_78,여가_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_83,일_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_84,일_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_87,여가_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_88,여가_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_93,장소이동_신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE3_94,장소이동_신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE8_1,평소 하루 앉아서 보내는 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE8_2,평소 하루 앉아서 보내는 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BH2_61,(성인) 2년간 암검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BM1_7,칫솔질 시기: 간식 후,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BM2_3,사용용품: 치간칫솔,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BP6_10,1년간 자살 생각 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BP6_2,1년간 자살 계획 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BP6_31,1년간 자살 시도 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BP7,1년간 정신문제 상담,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS13,(만6세이상) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS5,(성인) 1년간 하루이상 금연 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS9_2,(만6세이상) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DC2_ag,간암 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DC2_dg,간암 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DC2_pr,간암 현재 유병여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DC2_pt,간암 치료 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK4_ag,간경변증 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK4_dg,간경변증 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK4_pr,간경변증 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK4_pt,간경변증 치료,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK8_ag,B형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK8_dg,B형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK8_pr,B형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK8_pt,B형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK9_ag,C형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK9_dg,C형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK9_pr,C형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DK9_pt,C형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,D_2_1,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,D_2_wk,최근2주간 불편감일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,EC_wh,(취업자) 근로시간제,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,EC_wht_23,주당제 근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,EC_wht_5,변형근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,EC_wht_6,변형근로시간 : 기타상세,character,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,E_NWT,하루평균 근거리작업시간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_Bplt,혈소판,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HBfh1,B형간염 의사진단 여부(부),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HBfh2,B형간염 의사진단 여부(모),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HBfh3,B형간염 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HBsAg,B형간염표면항원(수치),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_Ubil,요빌리루빈,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_alt,ALT (SGPT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_ast,AST (SGOT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_cough2,연속 3개월이상 기침 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_fef25_75,노력성 호기 중간유량,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_fev1,1초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_fev1fvc,1초간 노력성 호기량 / 노력성 폐활량,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_fev1p,1초간 노력성 호기량(정상추정치와의 비율),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_fev6,6초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_fst,공복시간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_hcv,C형간염항체(수치),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_hepaB,B형간염표면항원 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_hepaC,C형간염 항체여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_sput2,연속 3개월이상 가래 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ1_mn,최근 1달간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ1_sb,최근 1달간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ2_ab,최근 1달간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ2_mn,최근 1달간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ3_mn,최근 1년간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ3_sb,최근 1년간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ4_18,(소아청소년) 활동제한 사유 : 경련/간질,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ4_ab,최근 1년간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ4_mn,최근 1년간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LW_br_dur,모유수유기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LW_br_mm,모유수유기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LW_br_yy,모유수유기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,MH1_yr,1년간 입원이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,MO1_wk,2주간 외래이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,OR1_2,1년간 구강검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,T_NQ_FIR,순간적 소음노출 경험,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,T_NQ_LS_T,작업장 외 소음노출 시간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,T_NQ_OCP_T,작업장 내 소음노출 기간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,T_NQ_PH_T,이어폰 사용시간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Total_slp_wd,(만12세이상) 주말 하루 평균 수면시간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Total_slp_wk,(만12세이상) 주중 하루 평균 수면시간,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_FM_D1,조제분유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_FM_D2,조제분유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_MTM_D1,모유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_MTM_D2,모유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,ij_expr,연간손상경험률,numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,mt_nontrt,연간미충족여부(병의원),numeric,read_as_sas7bdat,label
+liver_function,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,npins,민간의료보험가입여부,numeric,read_as_sas7bdat,label
+liver_function,hn16_pam.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,PAXHOUR,측정 시간(시),numeric,read_as_sas7bdat,label
+liver_function,hn16_pam.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,PAXMINUT,측정 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,AC1_yr,1년간 손상 발생여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량 동승 횟수,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부 - 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수 - 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부 - 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수 - 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부 - 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수 - 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD7_6,(성인) 1년간 타인의 음주로 인한 피해 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_31,1주일간 걷기 일수,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_32,걷기 지속 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_33,걷기 지속 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_73,일_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_74,일_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_77,여가_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_78,여가_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_83,일_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_84,일_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_87,여가_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_88,여가_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_93,장소이동_신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE3_94,장소이동_신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE8_1,평소 하루 앉아서 보내는 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE8_2,평소 하루 앉아서 보내는 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BH2_61,(성인) 2년간 암검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BM14,최근 1년간 치과진료 미치료여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BM14_1,최근 1년간 치과진료 미치료이유,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BM14_2,최근 1년간 치과진료 미치료이유:기타,character,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BM1_7,칫솔질 시기: 간식 후,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BM2_3,사용용품: 치간칫솔,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BP6_10,1년간 자살 생각 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BP6_2,1년간 자살 계획 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BP6_31,1년간 자살 시도 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BP7,1년간 정신문제 상담,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS13,(만6세이상) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS5,(성인) 현재흡연자 1년간 하루이상 금연 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS9_2,(만6세이상) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DC2_ag,간암 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DC2_dg,간암 의사진단,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DC2_pr,간암 현재 유병여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DC2_pt,간암 치료 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK4_ag,간경변증 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK4_dg,간경변증 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK4_pr,간경변증 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK4_pt,간경변증 치료,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK8_ag,B형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK8_dg,B형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK8_pr,B형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK8_pt,B형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK9_ag,C형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK9_dg,C형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK9_pr,C형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DK9_pt,C형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,D_2_1,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,D_2_wk,최근2주간 불편감일수,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,EC_wh,(취업자) 근로시간제,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,EC_wht_23,주당제 근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,EC_wht_5,변형근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,EC_wht_6,변형근로시간 : 기타상세,character,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,E_NWT,설문5:하루평균 근거리작업시간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_Bplt,혈소판,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HBfh1,B형간염 의사진단 여부(부),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HBfh2,B형간염 의사진단 여부(모),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HBfh3,B형간염 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HBsAg,B형간염표면항원(수치),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_Ubil,요빌리루빈,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_alt,ALT(SGPT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_ast,AST(SGOT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_cough2,연속 3개월이상 기침 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_fef25_75,노력성 호기 중간유량,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_fev1,1초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_fev1fvc,1초간 노력성 호기량 / 노력성 폐활량,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_fev1p,1초간 노력성 호기량(정상추정치와의 비율),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_fev6,6초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_fst,공복시간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_hcv,C형간염항체(수치),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_hepaB,B형간염표면항원 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_hepaC,C형간염항체 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_sput2,연속 3개월이상 가래 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LQ1_mn,최근 1달간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LQ1_sb,최근 1달간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LQ2_ab,최근 1달간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LQ2_mn,최근 1달간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LQ4_18,(소아청소년) 활동제한 사유 : 경련/간질,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LW_br_dur,모유수유기간 ※월로 환산,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LW_br_mm,모유수유기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LW_br_yy,모유수유기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,MH1_yr,1년간 입원이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,MO1_wk,2주간 외래이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,MO4_00,최근 1년간 치과병의원 이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,OR1_2,1년간 구강검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,T_NQ_FIR,설문6:순간적 소음노출 경험,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,T_NQ_LS_T,설문5-1:작업장 외 소음노출 시간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,T_NQ_OCP_T,설문4-1:작업장 내 소음노출 기간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,T_NQ_PH_T,설문3-1:이어폰 사용시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Total_slp_wd,주말 하루 평균 수면시간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Total_slp_wk,주중 하루 평균 수면시간,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_FM_D1,조제분유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_FM_D2,조제분유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_MTM_D1,모유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_MTM_D2,모유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,ij_expr,연간손상경험률,numeric,read_as_sas7bdat,label
+liver_function,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,npins,민간의료보험가입여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,AC1_yr,1년간 손상 발생여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량: 동승 횟수,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부: 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수: 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부: 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수: 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부: 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수: 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_61,1년간 타인의 음주로 인한 피해 여부: 소란,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_62,1년간 타인의 음주로 인한 피해 여부: 폭행,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_63,1년간 타인의 음주로 인한 피해 여부: 성추행,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_64,1년간 타인의 음주로 인한 피해 여부: 작업 또는 일상생활 중 사고,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_65,1년간 타인의 음주로 인한 피해 여부: 음주운전 사고,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_66,1년간 타인의 음주로 인한 피해 여부: 기타,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_67,1년간 타인의 음주로 인한 피해 여부: 기타상세,character,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_31,1주일간 걷기 일수,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_32,걷기 지속 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_33,걷기 지속 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_73,일_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_74,일_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_77,여가_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_78,여가_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_83,일_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_84,일_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_87,여가_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_88,여가_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_93,장소이동_신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE3_94,장소이동_신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE8_1,평소 하루 앉아서 보내는 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE8_2,평소 하루 앉아서 보내는 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BH2_61,(성인) 2년간 암검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BM1_7,칫솔질 시기: 간식 후,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BM2_3,사용용품: 치간칫솔,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BP6_10,1년간 자살 생각 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BP6_2,1년간 자살 계획 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BP6_31,1년간 자살 시도 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BP7,1년간 정신문제 상담,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS13,(만6세이상) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS5,(성인) 현재흡연자 1년간 하루이상 금연 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS9_2,(만6세이상) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DC2_ag,간암 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DC2_dg,간암 의사진단,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DC2_pr,간암 현재 유병여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DC2_pt,간암 치료 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK4_ag,간경변증 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK4_dg,간경변증 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK4_pr,간경변증 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK4_pt,간경변증 치료,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK8_ag,B형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK8_dg,B형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK8_pr,B형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK8_pt,B형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK9_ag,C형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK9_dg,C형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK9_pr,C형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DK9_pt,C형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,D_2_1,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,D_2_wk,최근2주간 불편감일수,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,EC_wht_23,주당제 근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,EC_wht_5,변형근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,EC_wht_6,변형근로시간 : 기타상세,character,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,E_NWT,설문5:하루평균 근거리작업시간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_Bplt,혈소판,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HBfh1,B형간염 의사진단 여부(부),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HBfh2,B형간염 의사진단 여부(모),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HBfh3,B형간염 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HBsAg,B형간염표면항원(수치),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_Ubil,요빌리루빈,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_alt,ALT(SGPT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_alt_etc,ALT(SGPT) 장비분석범위,character,read_as_sas7bdat,variable_and_label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_ast,AST(SGOT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_cough2,연속 3개월이상 기침 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_fef25_75,노력성 호기 중간유량,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_fev1,1초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_fev1fvc,1초간 노력성 호기량 / 노력성 폐활량,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_fev1p,1초간 노력성 호기량(정상추정치와의 비율),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_fev6,6초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_fst,공복시간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_hcv,C형간염항체(수치),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_hepaB,B형간염표면항원 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_hepaC,C형간염항체 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_sput2,연속 3개월이상 가래 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LQ1_mn,최근 1달간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LQ1_sb,최근 1달간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LQ2_ab,최근 1달간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LQ2_mn,최근 1달간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LQ4_18,(소아청소년) 활동제한 사유 : 경련/간질,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LW_br_dur,모유수유기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LW_br_mm,모유수유기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LW_br_yy,모유수유기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,MH1_yr,1년간 입원이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,MO1_wk,2주간 외래이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,MO4_00,최근 1년간 치과병의원 이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,OR1_2,최근 1년간 구강검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,T_NQ_FIR,순간적 소음노출 경험,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,T_NQ_LS_T,작업장 외 소음노출 시간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,T_NQ_OCP_T,작업장 내 소음노출 기간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,T_NQ_PH_T,이어폰 사용시간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Total_slp_wd,주말 하루 평균 수면시간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Total_slp_wk,주중 하루 평균 수면시간,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_FM_D1,조제분유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_FM_D2,조제분유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_MTM_D1,모유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_MTM_D2,모유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,ij_expr,연간손상경험률,numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,mt_nontrt,연간미충족여부(병의원),numeric,read_as_sas7bdat,label
+liver_function,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,npins,민간의료보험가입여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,AC1_yr,1년간 손상 발생여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량: 동승 횟수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부: 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수: 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부: 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수: 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부: 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수: 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_61,1년간 타인의 음주로 인한 피해 여부: 소란,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_62,1년간 타인의 음주로 인한 피해 여부: 폭행,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_63,1년간 타인의 음주로 인한 피해 여부: 성추행,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_64,1년간 타인의 음주로 인한 피해 여부: 작업 또는 일상생활 중 사고,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_65,1년간 타인의 음주로 인한 피해 여부: 음주운전 사고,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_66,1년간 타인의 음주로 인한 피해 여부: 기타,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_67,1년간 타인의 음주로 인한 피해 여부: 기타상세,character,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_31,1주일간 걷기 일수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_32,걷기 지속 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_33,걷기 지속 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_73,일_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_74,일_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_77,여가_고강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_78,여가_고강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_83,일_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_84,일_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_87,여가_중강도 신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_88,여가_중강도 신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_93,장소이동_신체활동 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE3_94,장소이동_신체활동 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE8_1,평소 하루 앉아서 보내는 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE8_2,평소 하루 앉아서 보내는 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BH2_61,(성인) 2년간 암검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BM1_7,칫솔질 시기: 간식 후,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BM2_3,사용용품: 치간칫솔,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO1_1,(성인) 1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO2_1,(만6세이상) 1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_02,체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BP16_1,(만12세이상) 주중(또는 일하는 날) 하루 평균 수면 시간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BP16_2,"(만12세이상) 주말(또는 일하지 않는 날, 일하지 않는 전날) 하루 평균 수면 시간",numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BP6_10,1년간 자살 생각 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BP6_2,1년간 자살 계획 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BP6_31,1년간 자살 시도 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BP7,1년간 정신문제 상담,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS12_47_2,(성인) 가끔 궐련형 전자담배 흡연자 최근 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS13,(성인) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS5,(성인) 1년간 하루이상 금연 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DC2_ag,간암 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DC2_dg,간암 의사진단,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DC2_pr,간암 현재 유병여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DC2_pt,간암 치료 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK4_ag,간경변증 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK4_dg,간경변증 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK4_pr,간경변증 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK4_pt,간경변증 치료,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK8_ag,B형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK8_dg,B형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK8_pr,B형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK8_pt,B형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK9_ag,C형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK9_dg,C형간염 의사진단여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK9_pr,C형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DK9_pt,C형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,D_2_1,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,D_2_wk,최근2주간 불편감일수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,EC_wht_23,주당 평균 근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,EC_wht_5,변형근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,EC_wht_6,변형근로시간 : 기타상세,character,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,E_CLD,설문: 콘택트렌즈 평생 착용기간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,E_NWT,설문:하루평균 근거리작업시간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_Bplt,혈소판,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_HBfh1,B형간염 의사진단 여부(부),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_HBfh2,B형간염 의사진단 여부(모),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_HBfh3,B형간염 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_Ualb,요알부민,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_Ualb_etc,요알부민 장비분석범위,character,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_Ubil,요빌리루빈,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_alt,ALT(SGPT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_alt_etc,ALT(SGPT) 장비분석범위,character,read_as_sas7bdat,variable_and_label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_ast,AST(SGOT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_cough2,연속 3개월이상 기침 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_fef25_75,노력성 호기 중간유량,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_fev1,1초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_fev1fvc,1초간 노력성 호기량 / 노력성 폐활량,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_fev1p,1초간 노력성 호기량(정상추정치와의 비율),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_fev6,6초간 노력성 호기량,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_fst,공복시간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_hepaB,B형간염표면항원 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_hepaC,C형간염항체 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_sput2,연속 3개월이상 가래 경험기간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LQ1_mn,최근 1달간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LQ1_sb,최근 1달간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LQ2_ab,최근 1달간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LQ2_mn,최근 1달간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LQ4_18,(청소년) 활동제한 사유 : 경련/간질,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LW_br_dur,모유수유기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LW_br_mm,모유수유기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LW_br_yy,모유수유기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,MH1_yr,1년간 입원이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,MO1_wk,2주간 외래이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,MO4_00,최근 1년간 치과병의원 이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,OR1_2,최근 1년간 구강검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,O_pain,최근 1년간 치통 경험유무,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,T_Q_CR2,비염증상 일주일 내 지속기간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,T_Q_CR3,비염증상 지속기간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,T_Q_HR_2,청각보조기기 사용기간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,T_Q_VC1,목소리 이상 기간,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_FM_D1,조제분유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_FM_D2,조제분유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_MTM_D1,모유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_MTM_D2,모유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,ij_expr,연간손상경험률,numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,mt_nontrt,연간미충족여부(병의원),numeric,read_as_sas7bdat,label
+liver_function,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,npins,민간의료보험가입여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,AC1_yr,1년간 손상 발생여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량: 동승 횟수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부: 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수: 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부: 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수: 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부: 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수: 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_61,1년간 타인의 음주로 인한 피해 여부: 소란,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_62,1년간 타인의 음주로 인한 피해 여부: 폭행,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_63,1년간 타인의 음주로 인한 피해 여부: 성추행,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_64,1년간 타인의 음주로 인한 피해 여부: 작업 또는 일상생활 중 사고,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_65,1년간 타인의 음주로 인한 피해 여부: 음주운전 사고,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_66,1년간 타인의 음주로 인한 피해 여부: 기타,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_67,1년간 타인의 음주로 인한 피해 여부: 기타상세,character,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_31,1주일간 걷기 일수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_32,걷기 지속 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_33,걷기 지속 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_73,고강도 신체활동 시간(시간): 일,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_74,고강도 신체활동 시간(분): 일,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_77,고강도 신체활동 시간(시간): 여가,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_78,고강도 신체활동 시간(분): 여가,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_83,중강도 신체활동 시간(시간): 일,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_84,중강도 신체활동 시간(분): 일,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_87,중강도 신체활동 시간(시간): 여가,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_88,중강도 신체활동 시간(분): 여가,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_93,신체활동 시간(시간): 장소이동,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE3_94,신체활동 시간(분): 장소이동,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE8_1,평소 하루 앉아서 보내는 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE8_2,평소 하루 앉아서 보내는 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BH2_61,(성인) 2년간 암검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BM1_7,어제 하루 칫솔질 : 간식 후,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BM2_3,(만12세이상) 사용 구강건강용품 : 치간칫솔,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BO1_1,(성인) 1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BO2_1,(만6세이상) 1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BP16_1,(만12세이상) 주중(또는 일하는 날) 하루 평균 수면 시간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BP16_2,"(만12세이상) 주말(또는 일하지 않는 날, 일하지 않는 전날) 하루 평균 수면 시간",numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BP6_10,1년간 자살 생각 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BP6_2,1년간 자살 계획 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BP6_31,1년간 자살 시도 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BP7,1년간 정신문제 상담,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS12_47_2,(성인) 가끔 궐련형 전자담배 흡연자 최근 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS13,(성인) 공공장소실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS3_3,(성인) 가끔흡연자 최근 1달간 일반담배(궐련) 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS5,(성인) 1년간 하루이상 금연 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_2,(성인) 과거흡연자 일반담배(궐련) 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 일반담배(궐련) 흡연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 일반담배(궐련) 흡연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_4,(성인) 과거 일반담배(궐련) 흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_4_1,(성인) 과거 일반담배(궐련) 흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_4_2,(성인) 과거 일반담배(궐련) 흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DC2_ag,간암 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DC2_dg,간암 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DC2_pr,간암 현재 유병여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DC2_pt,간암 치료 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK4_ag,간경변증 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK4_dg,간경변증 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK4_pr,간경변증 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK4_pt,간경변증 치료,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK8_ag,B형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK8_dg,B형간염 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK8_pr,B형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK8_pt,B형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK9_ag,C형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK9_dg,C형간염 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK9_pr,C형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DK9_pt,C형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,D_2_1,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,D_2_wk,최근2주간 불편감일수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,EC_wht_23,주당 평균 근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,EC_wht_5,변형근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,EC_wht_6,변형근로시간: 기타상세,character,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,E_CLD,설문: 콘택트렌즈 평생 착용기간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,E_NWT,설문:하루평균 근거리작업시간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_Bplt,혈소판,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_HBfh1,B형간염 의사진단 여부(부),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_HBfh2,B형간염 의사진단 여부(모),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_HBfh3,B형간염 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_Ualb,요알부민,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_Ualb_etc,요알부민 장비분석범위,character,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_Ubil,요빌리루빈,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_alt,ALT(SGPT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_alt_etc,ALT(SGPT) 장비분석범위,character,read_as_sas7bdat,variable_and_label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_ast,AST(SGOT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_fst,공복시간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_hepaB,B형간염표면항원 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_hepaC,C형간염항체 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LQ1_mn,최근 1달간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LQ1_sb,최근 1달간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LQ2_ab,최근 1달간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LQ2_mn,최근 1달간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LQ4_18,(청소년) 활동제한 사유: 경련/간질,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LW_br_dur,모유수유기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LW_br_mm,모유수유기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LW_br_yy,모유수유기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MH1_yr,1년간 입원이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO1_wk,2주간 외래이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_00,최근1년간 치과이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_11,최근1년간 치과진료-발치/구강내수술,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_12,최근1년간 치과진료-빠진/부러진 치아 치료,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_15,최근1년간 치과진료-기타,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_18,최근1년간 치과진료-보철물 제작/수리,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_4,최근1년간 치과진료-정기구강검진,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_7,최근1년간 치과진료-충치,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_8,최근1년간 치과진료-치통(신경치료),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,MO4_9,최근1년간 치과진료-치주질환(잇몸병치료),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,OR1_2,최근1년간 구강검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,O_pain,최근 1년간 치통 경험유무,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,T_Q_CR2,비염증상 일주일 내 지속기간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,T_Q_CR3,비염증상 지속기간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,T_Q_HR_2,청각보조기기 사용기간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,T_Q_VC1,목소리 이상 기간,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_FM_D1,조제분유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_FM_D2,조제분유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_MTM_D1,모유 수유기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_MTM_D2,모유 수유기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,ij_expr,(성인) 연간손상 경험률,numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,mt_nontrt,연간미충족여부(병의원),numeric,read_as_sas7bdat,label
+liver_function,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,npins,민간의료보험가입여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,AC1_yr,1년간 손상 발생여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량: 동승 횟수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부: 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수: 자전거,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부: 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수: 오토바이,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부: 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수: 자동차,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_61,1년간 타인의 음주로 인한 피해 여부: 소란,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_62,1년간 타인의 음주로 인한 피해 여부: 폭행,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_63,1년간 타인의 음주로 인한 피해 여부: 성추행,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_64,1년간 타인의 음주로 인한 피해 여부: 작업 또는 일상생활 중 사고,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_65,1년간 타인의 음주로 인한 피해 여부: 음주운전 사고,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_66,1년간 타인의 음주로 인한 피해 여부: 기타,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_67,1년간 타인의 음주로 인한 피해 여부: 기타상세,character,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_31,1주일간 걷기 일수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_32,걷기 지속 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_33,걷기 지속 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_73,고강도 신체활동 시간(시간): 일,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_74,고강도 신체활동 시간(분): 일,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_77,고강도 신체활동 시간(시간): 여가,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_78,고강도 신체활동 시간(분): 여가,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_83,중강도 신체활동 시간(시간): 일,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_84,중강도 신체활동 시간(분): 일,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_87,중강도 신체활동 시간(시간): 여가,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_88,중강도 신체활동 시간(분): 여가,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_93,신체활동 시간(시간): 장소이동,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE3_94,신체활동 시간(분): 장소이동,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE8_1,평소 하루 앉아서 보내는 시간(시간),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE8_2,평소 하루 앉아서 보내는 시간(분),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BH2_61,(성인) 2년간 암검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BM1_7,칫솔질 시기: 간식 후,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BM2_3,사용용품: 치간칫솔,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BO1_1,(성인) 1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BO2_1,(만6세이상) 1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BP6_10,1년간 자살 생각 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BP6_2,1년간 자살 계획 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BP6_31,1년간 자살 시도 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BP7,1년간 정신문제 상담,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS12_47_2,(성인) 가끔 궐련형 전자담배 흡연자 최근 1달간 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS13,(성인) 공공장소실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS3_3,(성인) 가끔흡연자 최근 1달간 일반담배(궐련) 흡연일수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS5,(성인) 1년간 하루이상 금연 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_2,(성인) 과거흡연자 일반담배(궐련) 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 일반담배(궐련) 흡연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 일반담배(궐련) 흡연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_4,(성인) 과거 일반담배(궐련) 흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_4_1,(성인) 과거 일반담배(궐련) 흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_4_2,(성인) 과거 일반담배(궐련) 흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DC2_ag,간암 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DC2_dg,간암 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DC2_pr,간암 현재 유병여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DC2_pt,간암 치료 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK4_ag,간경변증 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK4_dg,간경변증 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK4_pr,간경변증 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK4_pt,간경변증 치료,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK8_ag,B형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK8_dg,B형간염 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK8_pr,B형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK8_pt,B형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK9_ag,C형간염 진단시기,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK9_dg,C형간염 의사진단 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK9_pr,C형간염 현재 유병 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DK9_pt,C형간염 치료,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_CAFFEINE,[에너지음료]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_COFFEE,[당이 첨가되지 않은 커피]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_CWATER,[탄산수]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_FVJUICE,"[당이 첨가되지 않은 과일주스, 채소주스]의 최근 1년간 평균섭취빈도",numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_MILK,[흰우유]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SCOFFEE,[당이 첨가된 커피]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SFVJUICE,"[당이 첨가된 과일주스, 채소주스]의 최근 1년간 평균섭취빈도",numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SMILK,[가공우유]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SODA,[탄산음료]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SPORTS,[스포츠음료]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_STEA,[당이 첨가된 차류]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_TEA,[당이 첨가되지 않은 차류]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_YOGURT,[요구르트]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,D_2_1,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,D_2_wk,최근2주간 불편감일수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,EC_wht_23,주당 평균 근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,EC_wht_5,변형근로시간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,EC_wht_6,변형근로시간: 기타상세,character,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_CLD,설문: 콘택트렌즈 평생 착용기간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_CT,설문:하루평균 스마트기기 사용시간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_RT,설문:하루평균 독서시간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_Bplt,혈소판,numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_HBfh1,B형간염 의사진단 여부(부),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_HBfh2,B형간염 의사진단 여부(모),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_HBfh3,B형간염 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_Ualb,요알부민,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_Ualb_etc,요알부민 장비분석범위,character,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_Ubil,요빌리루빈,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_alt,ALT(SGPT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_ast,AST(SGOT),numeric,read_as_sas7bdat,variable_and_label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_fst,공복시간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_hepaB,B형간염표면항원 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_hepaC,C형간염항체 양성여부(10세이상),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LQ1_mn,최근 1달간 와병일수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LQ1_sb,최근 1달간 와병여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LQ2_ab,최근 1달간 결근여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LQ2_mn,최근 1달간 결근일수,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LQ4_18,(청소년) 활동제한 사유: 경련/간질,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LW_br_dur,모유수유기간(월 환산),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LW_br_mm,모유수유기간(월),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LW_br_yy,모유수유기간(연),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,MH1_yr,1년간 입원이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,MO1_wk,2주간 외래이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,MO4_00,최근 1년간 치과병의원 이용 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,OR1_2,최근 1년간 구강검진 여부,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,O_pain,최근 1년간 치통 경험유무,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,T_Q_CR2,비염증상 일주일 내 지속기간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,T_Q_CR3,비염증상 지속기간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,T_Q_HR_2,청각보조기기 사용기간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,T_Q_VC1,목소리 이상 기간,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_FM_D1,조제분유 수유 기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_FM_D2,조제분유 수유 기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_MTM_D1,모유 수유 기간 1차,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_MTM_D2,모유 수유 기간 2차,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,ij_expr,(성인) 연간손상 경험률,numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,mt_nontrt,연간미충족여부(병의원),numeric,read_as_sas7bdat,label
+liver_function,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,npins,민간의료보험가입여부,numeric,read_as_sas7bdat,label

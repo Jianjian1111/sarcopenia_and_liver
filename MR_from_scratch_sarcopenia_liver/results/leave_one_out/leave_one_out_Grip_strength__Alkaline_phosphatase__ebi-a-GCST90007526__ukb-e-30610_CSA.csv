@@ -1,0 +1,7 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alkaline phosphatase || id:ukb-e-30610_CSA,ebi-a-GCST90007526,ukb-e-30610_CSA,NA,rs10952289,-0.2065763391881287,0.1780874287183483,0.2460604158843789
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alkaline phosphatase || id:ukb-e-30610_CSA,ebi-a-GCST90007526,ukb-e-30610_CSA,NA,rs143384,-0.07416526809062975,0.19319487763015403,0.7010611811009138
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alkaline phosphatase || id:ukb-e-30610_CSA,ebi-a-GCST90007526,ukb-e-30610_CSA,NA,rs185320691,-0.1920389974537539,0.16277075181740175,0.23807472393684756
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alkaline phosphatase || id:ukb-e-30610_CSA,ebi-a-GCST90007526,ukb-e-30610_CSA,NA,rs7624084,-0.1322303698512496,0.17572448172168317,0.4517583071304581
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alkaline phosphatase || id:ukb-e-30610_CSA,ebi-a-GCST90007526,ukb-e-30610_CSA,NA,rs958685,-0.2582492032980229,0.17870958410409152,0.1484361114179004
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alkaline phosphatase || id:ukb-e-30610_CSA,ebi-a-GCST90007526,ukb-e-30610_CSA,NA,All,-0.17599365063322892,0.15823123544713247,0.26602807014120317

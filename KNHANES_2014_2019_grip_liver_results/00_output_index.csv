@@ -1,0 +1,13 @@
+file,description
+00_target_files.csv,SAS data files used for KNHANES 2014-2019
+01_raw_sample_by_year.csv,Raw sample size by year
+02_processed_KNHANES_2014_2019_all.csv,Processed full KNHANES 2014-2019 dataset
+03_analysis_dataset_KNHANES_2014_2019.csv,Final adult analysis dataset
+04_sample_counts.csv,Sample counts and major event counts
+05_binary_grip_exposure_binary_liver_outcomes_OR.csv,Survey-weighted logistic models: binary grip definitions and binary liver outcomes
+06_continuous_grip_burden_binary_liver_outcomes_OR.csv,Survey-weighted logistic models: continuous grip burden and binary liver outcomes
+07_grip_exposures_continuous_liver_metabolic_outcomes_beta.csv,Survey-weighted linear models: grip exposures and continuous liver/metabolic outcomes
+08_sex_stratified_primary_results_OR.csv,Sex-stratified primary logistic models
+09_binary_grip_exposure_OR_forest.pdf,Forest plot for binary grip definitions
+10_continuous_grip_burden_OR_forest.pdf,Forest plot for continuous grip burden
+11_key_KNHANES_validation_OR_forest.pdf,Focused forest plot for key outcomes

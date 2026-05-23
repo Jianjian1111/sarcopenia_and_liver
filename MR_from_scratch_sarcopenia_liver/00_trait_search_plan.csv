@@ -1,0 +1,19 @@
+role,trait_group,trait_key,query_label,keywords,priority,outcome_type,sample_overlap_flag,selection_note
+exposure,muscle_strength,Grip strength,Grip strength,grip strength|hand grip|handgrip,primary,,possible_UKB,Muscle strength proxy; not clinical sarcopenia.
+exposure,muscle_mass,Appendicular lean mass,Appendicular lean mass,appendicular lean mass|appendicular lean|limb lean mass|leg lean mass|arm lean mass,primary,,possible_UKB,Muscle mass proxy.
+exposure,muscle_mass,Fat-free mass,Fat-free mass,fat-free mass|fat free mass|whole body fat-free mass|lean mass,secondary,,possible_UKB,Sensitivity muscle-mass proxy.
+exposure,physical_performance,Walking pace,Walking pace,walking pace|usual walking pace,secondary,,possible_UKB,Physical performance proxy.
+outcome,liver_enzyme_primary,Alanine aminotransferase,Alanine aminotransferase,alanine aminotransferase|\bALT\b|30620,primary,continuous,possible_UKB,Primary liver enzyme.
+outcome,liver_enzyme_primary,Aspartate aminotransferase,Aspartate aminotransferase,aspartate aminotransferase|\bAST\b|30650,primary,continuous,possible_UKB,Primary liver enzyme.
+outcome,liver_enzyme_primary,Gamma-glutamyl transferase,Gamma-glutamyl transferase,gamma glutamyl|gamma-glutamyl|\bGGT\b|30730,primary,continuous,possible_UKB,Primary metabolic/cholestatic liver enzyme.
+outcome,liver_enzyme_primary,Alkaline phosphatase,Alkaline phosphatase,alkaline phosphatase|\bALP\b|30610,primary,continuous,possible_UKB,Primary cholestatic enzyme.
+outcome,steatosis_primary,NAFLD,NAFLD,NAFLD|non-alcoholic fatty liver|nonalcoholic fatty liver|fatty liver|MASLD,primary,binary,prefer_non_UKB,Primary steatosis phenotype.
+outcome,fibrosis_cirrhosis_secondary,Liver fibrosis,Liver fibrosis,liver fibrosis|hepatic fibrosis|fibrosis,secondary,binary,prefer_non_UKB,Secondary progression phenotype.
+outcome,fibrosis_cirrhosis_secondary,Liver cirrhosis,Liver cirrhosis,liver cirrhosis|hepatic cirrhosis|cirrhosis,secondary,binary,prefer_non_UKB,Secondary progression phenotype.
+outcome,cancer_exploratory,Hepatocellular carcinoma,Hepatocellular carcinoma,hepatocellular carcinoma|liver cell carcinoma|\bHCC\b,exploratory,binary,prefer_non_UKB,Exploratory only.
+outcome,cancer_exploratory,Liver and intrahepatic bile duct cancer,Liver and intrahepatic bile duct cancer,liver and intrahepatic|intrahepatic bile duct|liver cancer,exploratory,binary,prefer_non_UKB,Broad cancer endpoint; not pure HCC.
+mvmr_covariate,adiposity,BMI,Body mass index,body mass index|\bBMI\b,covariate,,possible_UKB,Main MVMR covariate.
+mvmr_covariate,diabetes,Type 2 diabetes,Type 2 diabetes,type 2 diabetes|T2D|diabetes mellitus type 2,covariate,,prefer_non_UKB,MVMR covariate.
+mvmr_covariate,lipids,Triglycerides,Triglycerides,triglycerides|triglyceride,covariate,,possible_UKB,MVMR lipid covariate.
+mvmr_covariate,lipids,HDL cholesterol,HDL cholesterol,HDL cholesterol|high density lipoprotein,covariate,,possible_UKB,MVMR lipid covariate.
+mvmr_covariate,lipids,LDL cholesterol,LDL cholesterol,LDL cholesterol|low density lipoprotein,covariate,,possible_UKB,MVMR lipid covariate.

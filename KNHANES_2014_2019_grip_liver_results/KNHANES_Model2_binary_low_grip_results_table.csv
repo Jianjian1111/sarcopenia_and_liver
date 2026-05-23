@@ -1,0 +1,19 @@
+Exposure,Outcome,OR (95% CI),P value,FDR,FDR < 0.05
+Low grip strength (AWGS 2019),AST/ALT > 1,"1.42 (1.25, 1.61)",7.59e-08,4.56e-07,Yes
+Low grip strength (AWGS 2019),"AST/ALT ratio, Q4","1.80 (1.61, 2.01)",2.22e-23,3.99e-22,Yes
+Low grip strength (AWGS 2019),FIB-4 ≥ 1.3,"0.78 (0.67, 0.90)",7.06e-04,0.003,Yes
+Low grip strength (AWGS 2019),FIB-4 ≥ 2.67,"1.17 (0.98, 1.40)",0.076,0.124,No
+Low grip strength (AWGS 2019),HSI > 36,"0.86 (0.75, 0.97)",0.019,0.049,Yes
+Low grip strength (AWGS 2019),Hepatocellular injury,"0.92 (0.79, 1.07)",0.286,0.368,No
+Low grip strength (AWGS 2019),Hepatocellular injury (>40 U/L definition),"0.95 (0.79, 1.14)",0.572,0.645,No
+Low grip strength (AWGS 2019),High ALT,"0.88 (0.73, 1.05)",0.160,0.222,No
+Low grip strength (AWGS 2019),High AST,"0.99 (0.83, 1.18)",0.909,0.909,No
+Low grip strength (Chinese guideline 2026),AST/ALT > 1,"1.12 (1.00, 1.25)",0.048,0.086,No
+Low grip strength (Chinese guideline 2026),"AST/ALT ratio, Q4","1.44 (1.30, 1.60)",1.39e-11,1.25e-10,Yes
+Low grip strength (Chinese guideline 2026),FIB-4 ≥ 1.3,"0.86 (0.77, 0.96)",0.006,0.017,Yes
+Low grip strength (Chinese guideline 2026),FIB-4 ≥ 2.67,"1.22 (1.01, 1.46)",0.034,0.077,No
+Low grip strength (Chinese guideline 2026),HSI > 36,"0.84 (0.75, 0.95)",0.005,0.017,Yes
+Low grip strength (Chinese guideline 2026),Hepatocellular injury,"1.04 (0.91, 1.19)",0.574,0.645,No
+Low grip strength (Chinese guideline 2026),Hepatocellular injury (>40 U/L definition),"1.18 (1.01, 1.38)",0.042,0.083,No
+Low grip strength (Chinese guideline 2026),High ALT,"0.98 (0.82, 1.16)",0.782,0.828,No
+Low grip strength (Chinese guideline 2026),High AST,"1.14 (0.98, 1.33)",0.093,0.139,No

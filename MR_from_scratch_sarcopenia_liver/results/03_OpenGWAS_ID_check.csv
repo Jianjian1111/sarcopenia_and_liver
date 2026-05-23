@@ -1,0 +1,19 @@
+id,trait,build,group_name,category,subcategory,population,sex,author,nsnp,sample_size,year,ontology,unit,consortium,pmid,mr,priority,note,id_checked,available,error,ncase,ncontrol,sd
+ebi-a-GCST90000025,Appendicular lean mass,HG19/GRCh37,public,NA,NA,European,NA,Pei YF,18071518,450243,2020,NA,NA,NA,33097823,1,0,NA,ebi-a-GCST90000025,TRUE,NA,NA,NA,NA
+ukb-e-23121_CSA,Arm fat-free mass (right),HG19/GRCh37,public,Continuous,NA,South Asian,Males and Females,Pan-UKB team,9811391,8658,2020,NA,NA,NA,NA,1,0,NA,ukb-e-23121_CSA,TRUE,NA,8658,0,NA
+ebi-a-GCST90007526,Low hand grip strength (60 years and older) (EWGSOP),HG19/GRCh37,public,NA,NA,European,NA,Jones G,9336415,256523,2021,NA,NA,NA,33510174,1,0,NA,ebi-a-GCST90007526,TRUE,NA,48596,207927,NA
+ukb-e-924_AFR,Usual walking pace,HG19/GRCh37,public,Continuous,NA,African American or Afro-Caribbean,Males and Females,Pan-UKB team,15533447,6463,2020,NA,NA,NA,NA,1,0,NA,ukb-e-924_AFR,TRUE,NA,6463,0,NA
+ieu-a-2,Body mass index,HG19/GRCh37,public,Risk factor,Anthropometric,Mixed,Males and Females,Locke AE,2555511,339224,2015,NA,SD (kg/m^2),GIANT,25673413,1,1,NA,ieu-a-2,TRUE,NA,NA,NA,4.77
+ebi-a-GCST006867,Type 2 diabetes,HG19/GRCh37,public,NA,NA,European,NA,Xue A,5030727,655666,2018,NA,logOR,NA,30054458,1,0,NA,ebi-a-GCST006867,TRUE,NA,61714,1178,NA
+ukb-e-30760_CSA,HDL cholesterol,HG19/GRCh37,public,Continuous,NA,South Asian,Males and Females,Pan-UKB team,9811631,7688,2020,NA,NA,NA,NA,1,0,NA,ukb-e-30760_CSA,TRUE,NA,7688,0,NA
+ieu-b-110,LDL cholesterol,HG19/GRCh37,public,Continuous,Lipid,European,Males and Females,"Richardson, Tom",12321875,440546,2020,NA,NA,UK Biobank,32203549,1,0,NA,ieu-b-110,TRUE,NA,NA,NA,NA
+ukb-e-30870_CSA,Triglycerides,HG19/GRCh37,public,Continuous,NA,South Asian,Males and Females,Pan-UKB team,9811929,8415,2020,NA,NA,NA,NA,1,0,NA,ukb-e-30870_CSA,TRUE,NA,8415,0,NA
+ieu-b-4953,Liver cell carcinoma,HG19/GRCh37,public,Disease,Cancer,European,Males and Females,Burrows,6304034,372184,2021,EFO:0000182,NA,UK Biobank,NA,1,0,NA,ieu-b-4953,TRUE,NA,168,372016,NA
+finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,Malignant neoplasm of liver and intrahepatic bile ducts (all cancers excluded),HG19/GRCh37,public,Binary,NA,European,Males and Females,NA,16380303,NA,2021,NA,NA,NA,NA,1,0,C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,TRUE,NA,304,174006,NA
+bbj-a-105,Cirrhosis,HG19/GRCh37,public,Binary,NA,East Asian,Males and Females,Ishigaki K,8885805,212453,2019,NA,NA,NA,NA,1,0,NA,bbj-a-105,TRUE,NA,2184,210269,NA
+ebi-a-GCST90018908,Pulmonary fibrosis,HG19/GRCh37,public,NA,NA,European,NA,Sakaue S,24195349,469126,2021,NA,NA,NA,34594039,1,NA,,ebi-a-GCST90018908,TRUE,NA,1566,467560,NA
+ukb-e-30620_CSA,Alanine aminotransferase,HG19/GRCh37,public,Continuous,NA,South Asian,Males and Females,Pan-UKB team,9811826,8407,2020,NA,NA,NA,NA,1,0,NA,ukb-e-30620_CSA,TRUE,NA,8407,0,NA
+ukb-e-30610_CSA,Alkaline phosphatase,HG19/GRCh37,public,Continuous,NA,South Asian,Males and Females,Pan-UKB team,9812075,8422,2020,NA,NA,NA,NA,1,0,NA,ukb-e-30610_CSA,TRUE,NA,8422,0,NA
+ukb-e-30650_CSA,Aspartate aminotransferase,HG19/GRCh37,public,Continuous,NA,South Asian,Males and Females,Pan-UKB team,9812381,8395,2020,NA,NA,NA,NA,1,0,NA,ukb-e-30650_CSA,TRUE,NA,8395,0,NA
+ukb-e-30730_CSA,Gamma glutamyltransferase,HG19/GRCh37,public,Continuous,NA,South Asian,Males and Females,Pan-UKB team,9812113,8422,2020,NA,NA,NA,NA,1,0,NA,ukb-e-30730_CSA,TRUE,NA,8422,0,NA
+ebi-a-GCST90091033,Nonalcoholic fatty liver disease,HG19/GRCh37,public,NA,NA,European,NA,Ghodsian N,6784388,778614,2021,NA,NA,NA,34841290,1,NA,,ebi-a-GCST90091033,TRUE,NA,8434,770180,NA

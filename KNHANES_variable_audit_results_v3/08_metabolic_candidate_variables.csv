@@ -1,0 +1,778 @@
+category,file_name,extension,file,variable,label,class,read_status,matched_text
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량 동승 횟수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부 - 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수 - 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부 - 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수 - 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부 - 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수 - 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD1,(만12세이상) 평생음주경험,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD2,(만12세이상) 음주 시작 연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD2_1,(만12세이상) 한번에 마시는 음주량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BD7_6,(성인) 1년간 타인의 음주로 인한 피해 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BE5_2,1주일간 유연성운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BM13_1,치아손상 사유 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_01,체중조절방법 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_03,체중조절방법 : 식사량 감소,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_04,(성인) 체중조절방법 : 처방된 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_05,(성인) 체중조절방법 : 임의 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_07,체중조절방법 : 건강기능식품,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_09,체중조절방법 : 원푸드다이어트,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_10,체중조절방법 : 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_11,체중조절방법 : 기타 상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_12,(성인) 체중조절방법 : 한약복용,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BO3_14,체중조절방법 : 결식,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS13,(성인) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS1_1,(성인) 평생흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS3_1,(성인) 현재흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS3_2,(성인) 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS5_24,"(성인) 금연방법 : 흡연욕구저하제(금연초, 쑥담배 등)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_3,(성인) 과거흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS9_1,(성인) 가정실내 일상적 흡연자 유무,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_3,당뇨병치료여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_31,당뇨병치료_인슐린 주사,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_32,당뇨병치료_당뇨병약,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_33,당뇨병치료_비약물 요법,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_34,당뇨병치료_기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_35,당뇨병치료_기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_ag,"당뇨병 진단시기(소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_dg,"당뇨병 의사진단여부 (소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_pr,당뇨병 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,DE1_pt,당뇨병 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_BMI,체질량지수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_DM,당뇨병 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_DMdg,당뇨병 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_DMdr,검진당일 당뇨병 약 복용 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_DMfh1,당뇨병 의사진단 여부(부),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_DMfh2,당뇨병 의사진단 여부(모),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_DMfh3,당뇨병 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HCHOL,고콜레스테롤혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HDL_st2,전환식 HDL-콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HbA1c,당화혈색소,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_LDL_drct,LDL-콜레스테롤(직접검사),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_LHDL_st2,저HDL-콜레스테롤혈증 유병여부(10세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_chol,총콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_glu,공복혈당,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_ht,신장,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_wc,허리둘레,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_wt,체중,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LQ4_07,(성인) 활동제한 사유: 당뇨병,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LQ_1EQL,EuroQoL : 운동능력,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_FAT,지방섭취량(g),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_chol,콜레스테롤섭취량(mg),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_BTH_WT,출생시 체중,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,pa_aerobic,유산소신체활동실천여부,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,sm_presnt,현재흡연율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량 동승 횟수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부 - 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수 - 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부 - 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수 - 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부 - 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수 - 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD1,(만12세이상) 평생음주경험,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD2,(만12세이상) 음주 시작 연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD2_1,(만12세이상) 한번에 마시는 음주량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD4,(성인) 음주 자제 안 된 경우의 빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD5,(성인) 음주로 인한 일상생활 지장 빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD6,(성인) 음주 다음날 아침 해장술 빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD7_1,(성인) 음주 후 후회 빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD7_2,(성인) 음주 후 취중 일 망각빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD7_3,(성인) 음주로 인한 상해여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BD7_6,(성인) 1년간 타인의 음주로 인한 피해 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BE5_2,1주일간 유연성운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BM13_1,치아손상 사유 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_01,체중조절방법 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_03,체중조절방법 : 식사량 감소,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_04,(성인) 체중조절방법 : 처방된 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_05,(성인) 체중조절방법 : 임의 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_07,체중조절방법 : 건강기능식품,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_09,체중조절방법 : 원푸드다이어트,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_10,체중조절방법 : 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_11,체중조절방법 : 기타 상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_12,(성인) 체중조절방법 : 한약복용,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BO3_14,체중조절방법 : 결식,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS13,(성인) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS1_1,(성인) 평생흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS2_1,(성인) 흡연 시작연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS2_2,(성인) 매일흡연연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS3_1,(성인) 현재흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS3_2,(성인) 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS5_24,"(성인) 금연방법 : 흡연욕구저하제(금연초, 쑥담배 등)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_3,(성인) 과거흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS8,(성인) 흡연 예방 및 금연 교육,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_3,당뇨병치료여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_31,당뇨병치료_인슐린 주사,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_32,당뇨병치료_당뇨병약,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_33,당뇨병치료_비약물 요법,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_34,당뇨병치료_기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_35,당뇨병치료_기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_ag,"당뇨병 진단시기(소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_dg,"당뇨병 의사진단여부 (소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_pr,당뇨병 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,DE1_pt,당뇨병 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_BMI,체질량지수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_DM,당뇨병 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_DMdg,당뇨병 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_DMdr,검진당일 당뇨병 약 복용 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_DMfh1,당뇨병 의사진단 여부(부),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_DMfh2,당뇨병 의사진단 여부(모),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_DMfh3,당뇨병 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HCHOL,고콜레스테롤혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HDL_st2,전환식 HDL-콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HbA1c,당화혈색소,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_LDL_drct,LDL-콜레스테롤(직접검사),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_LHDL_st2,저HDL-콜레스테롤혈증 유병여부(10세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_chol,총콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_glu,공복혈당,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_ht,신장,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_insulin,인슐린,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_wc,허리둘레,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_wt,체중,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LQ4_07,(성인) 활동제한 사유: 당뇨병,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LQ_1EQL,EuroQoL : 운동능력,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_CHOL,콜레스테롤섭취량(mg),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_FAT,지방섭취량(g),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_BTH_WT,출생시 체중,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,pa_aerobic,유산소신체활동실천율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,sm_presnt,현재흡연율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량 동승 횟수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부 - 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수 - 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부 - 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수 - 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부 - 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수 - 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD1,(만12세이상) 평생음주경험,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD2,(만12세이상) 음주 시작 연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD2_1,(만12세이상) 한번에 마시는 음주량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BD7_6,(성인) 1년간 타인의 음주로 인한 피해 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BM13_1,치아손상 사유 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_01,체중조절방법 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_03,체중조절방법 : 식사량 감소,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_04,(성인) 체중조절방법 : 처방된 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_05,(성인) 체중조절방법 : 임의 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_07,체중조절방법 : 건강기능식품,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_09,체중조절방법 : 원푸드다이어트,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_10,체중조절방법 : 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_11,체중조절방법 : 기타 상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_12,(성인) 체중조절방법 : 한약복용,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BO3_14,체중조절방법 : 결식,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS13,(만6세이상) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS1_1,(성인) 평생흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS2_1,(성인) 흡연 시작연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS3_1,(성인) 현재흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS3_2,(성인) 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_3,(성인) 과거흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,BS9_2,(만6세이상) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_3,당뇨병혈당관리치료여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_31,당뇨병혈당관리치료_인슐린 주사,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_32,당뇨병혈당관리치료_당뇨병약,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_33,당뇨병혈당관리치료_비약물 요법,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_34,당뇨병혈당관리치료_기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_35,당뇨병혈당관리치료_기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_ag,"당뇨병 진단시기(소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_dg,"당뇨병 의사진단여부 (소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_pr,당뇨병 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,DE1_pt,당뇨병 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_BMI,체질량지수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_DM,당뇨병 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_DMdg,당뇨병 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_DMdr,검진당일 당뇨병 약 복용 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_DMfh1,당뇨병 의사진단 여부(부),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_DMfh2,당뇨병 의사진단 여부(모),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_DMfh3,당뇨병 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HCHOL,고콜레스테롤혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HDL_st2,전환식적용 HDL-콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HbA1c,당화혈색소,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_LDL_drct,LDL-콜레스테롤(직접검사),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_chol,총콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_glu,공복혈당,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_ht,신장,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_wc,허리둘레,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_wt,체중,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ4_07,(성인) 활동제한 사유: 당뇨병,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LQ_1EQL,EuroQoL : 운동능력,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_BTH_WT,출생시 체중,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,pa_aerobic,유산소신체활동실천율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,sm_presnt,현재흡연율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량 동승 횟수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부 - 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수 - 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부 - 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수 - 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부 - 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수 - 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD1,(만12세이상) 평생음주경험,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD2,(만12세이상) 음주 시작 연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD2_1,(만12세이상) 한번에 마시는 음주량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD2_14,(만12세이상) 한번에 마시는 음주량_잔,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BD7_6,(성인) 1년간 타인의 음주로 인한 피해 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BM13_1,치아손상 사유 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_01,체중조절방법 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_03,체중조절방법 : 식사량 감소,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_04,(성인) 체중조절방법 : 처방된 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_05,(성인) 체중조절방법 : 임의 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_07,체중조절방법 : 건강기능식품,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_09,체중조절방법 : 원푸드다이어트,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_10,체중조절방법 : 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_11,체중조절방법 : 기타 상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_12,(성인) 체중조절방법 : 한약복용,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BO3_14,체중조절방법 : 결식,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS13,(만6세이상) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS1_1,(성인) 평생흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS2_1,(성인) 흡연 시작연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS3_1,(성인) 현재흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS3_2,(성인) 현재흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS5,(성인) 현재흡연자 1년간 하루이상 금연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS5_1,(성인) 현재흡연자 1개월내 금연계획,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_3,(성인) 과거흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간 ※월로 환산,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,BS9_2,(만6세이상) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_3,당뇨병혈당관리치료여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_31,당뇨병혈당관리치료_인슐린 주사,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_32,당뇨병혈당관리치료_당뇨병약,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_33,당뇨병혈당관리치료_비약물 요법,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_34,당뇨병혈당관리치료_기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_35,당뇨병혈당관리치료_기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_ag,"당뇨병 진단시기(소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_dg,"당뇨병 의사진단여부 (소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_pr,당뇨병 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,DE1_pt,당뇨병 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,E_DM,당뇨망막병증 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,E_DME,당뇨황반부종 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,E_DME_l,당뇨황반부종 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,E_DME_r,당뇨황반부종 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,E_DM_l,당뇨망막병증 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,E_DM_r,당뇨망막병증 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_BMI,체질량지수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_DM,당뇨병 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_DMdg,당뇨병 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_DMdr,검진당일 당뇨병 약 복용 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_DMfh1,당뇨병 의사진단 여부(부),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_DMfh2,당뇨병 의사진단 여부(모),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_DMfh3,당뇨병 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HCHOL,고콜레스테롤혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HDL_st2,HDL-콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HbA1c,당화혈색소,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_LDL_drct,LDL-콜레스테롤(직접검사),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_chol,총콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_glu,공복혈당,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_ht,신장,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_wc,허리둘레,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_wt,체중,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LQ4_07,(성인) 활동제한 사유: 당뇨병,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LQ_1EQL,EuroQoL : 운동능력,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_BTH_WT,출생시 체중,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,pa_aerobic,유산소신체활동실천율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,sm_presnt,현재흡연율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량: 동승 횟수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부: 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수: 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부: 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수: 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부: 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수: 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD1,(만12세이상) 평생음주경험,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD2,(만12세이상) 음주 시작 연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD2_1,(만12세이상) 한번에 마시는 음주량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD2_14,(만12세이상) 한번에 마시는 음주량_잔,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_61,1년간 타인의 음주로 인한 피해 여부: 소란,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_62,1년간 타인의 음주로 인한 피해 여부: 폭행,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_63,1년간 타인의 음주로 인한 피해 여부: 성추행,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_64,1년간 타인의 음주로 인한 피해 여부: 작업 또는 일상생활 중 사고,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_65,1년간 타인의 음주로 인한 피해 여부: 음주운전 사고,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_66,1년간 타인의 음주로 인한 피해 여부: 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BD7_67,1년간 타인의 음주로 인한 피해 여부: 기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BM13_1,치아손상 사유: 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO1_1,1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO2_1,1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_01,체중조절방법 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_02,(성인) 체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_03,체중조절방법 : 식사량 감소,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_04,(성인) 체중조절방법 : 처방된 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_05,(성인) 체중조절방법 : 임의 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_07,체중조절방법 : 건강기능식품,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_09,체중조절방법 : 원푸드다이어트,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_10,체중조절방법 : 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_11,체중조절방법 : 기타 상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_12,(성인) 체중조절방법 : 한약복용,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BO3_14,체중조절방법 : 결식,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS13,(만6세이상) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS1_1,(성인) 평생흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS2_1,(성인) 흡연 시작연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS2_2,(성인) 매일 흡연 시작연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS3_1,(성인) 현재흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS3_2,(성인) 현재흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS5,(성인) 현재흡연자 1년간 하루이상 금연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_3,(성인) 과거흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,BS9_2,(만6세이상) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_3,당뇨병혈당관리치료여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_31,당뇨병혈당관리치료_인슐린 주사,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_32,당뇨병혈당관리치료_당뇨병약,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_33,당뇨병혈당관리치료_비약물 요법,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_34,당뇨병혈당관리치료_기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_35,당뇨병혈당관리치료_기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_ag,"당뇨병 진단시기(소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_dg,"당뇨병 의사진단여부 (소아,청소년 포함)",numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_pr,당뇨병 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,DE1_pt,당뇨병 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,E_DM,당뇨망막병증 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,E_DME,당뇨황반부종 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,E_DME_l,당뇨황반부종 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,E_DME_r,당뇨황반부종 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,E_DM_l,당뇨망막병증 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,E_DM_r,당뇨망막병증 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_BMI,체질량지수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_DM,당뇨병 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_DMdg,당뇨병 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_DMdr,검진당일 당뇨병 약 복용 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_DMfh1,당뇨병 의사진단 여부(부),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_DMfh2,당뇨병 의사진단 여부(모),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_DMfh3,당뇨병 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HCHOL,고콜레스테롤혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HDL_st2,HDL-콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HbA1c,당화혈색소,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_LDL_drct,LDL-콜레스테롤(직접검사),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_chol,총콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_glu,공복혈당,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_ht,신장,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_wc,허리둘레,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_wt,체중,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LQ4_07,(성인) 활동제한 사유: 당뇨병,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LQ_1EQL,EuroQoL : 운동능력,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_BTH_WT,출생시 체중,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,pa_aerobic,유산소신체활동실천율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,sm_presnt,현재흡연율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량: 동승 횟수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부: 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수: 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부: 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수: 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부: 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수: 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD1,(만12세이상) 평생음주경험,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD2,(만12세이상) 음주 시작 연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD2_1,(만12세이상) 한번에 마시는 음주량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD2_14,(만12세이상) 한번에 마시는 음주량_잔,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_61,1년간 타인의 음주로 인한 피해 여부: 소란,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_62,1년간 타인의 음주로 인한 피해 여부: 폭행,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_63,1년간 타인의 음주로 인한 피해 여부: 성추행,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_64,1년간 타인의 음주로 인한 피해 여부: 작업 또는 일상생활 중 사고,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_65,1년간 타인의 음주로 인한 피해 여부: 음주운전 사고,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_66,1년간 타인의 음주로 인한 피해 여부: 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BD7_67,1년간 타인의 음주로 인한 피해 여부: 기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BM13_1,치아손상 사유: 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO1_1,(성인) 1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO2_1,(만6세이상) 1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_01,체중조절방법 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_02,체중조절방법 : 단식(24시간 이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_03,체중조절방법 : 식사량 감소,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_04,체중조절방법 : 처방된 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_05,체중조절방법 : 임의 체중감량제,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_07,체중조절방법 : 건강기능식품,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_09,체중조절방법 : 원푸드다이어트,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_10,체중조절방법 : 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_11,체중조절방법 : 기타 상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_12,체중조절방법 : 한약복용,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BO3_14,체중조절방법 : 결식,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS12_47_1,(성인) 궐련형 전자담배 하루평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS12_47_2,(성인) 가끔 궐련형 전자담배 흡연자 최근 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS13,(성인) 공공기관실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS1_1,(성인) 평생흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS2_1,(성인) 흡연 시작연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS3_1,(성인) 현재흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS3_2,(성인) 현재흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS3_3,(성인) 가끔흡연자 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_2,(성인) 과거흡연자 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 흡연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 흡연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_3,(성인) 과거흡연자 하루 평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_4,(성인) 과거흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_4_1,(성인) 과거흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS6_4_2,(성인) 과거흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_3,당뇨병혈당관리치료여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_31,당뇨병혈당관리치료_인슐린 주사,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_32,당뇨병혈당관리치료_당뇨병약,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_33,당뇨병혈당관리치료_비약물 요법,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_34,당뇨병혈당관리치료_기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_35,당뇨병혈당관리치료_기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_ag,당뇨병 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_dg,당뇨병 의사진단여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_pr,당뇨병 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DE1_pt,당뇨병 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DH7_ag,당뇨망막병증 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DH7_dg,당뇨망막병증 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DH7_pr,당뇨망막병증 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DH7_pt,당뇨망막병증 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DN1_ag,콩팥병(신장질환) 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DN1_dg,콩팥병(신장질환) 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DN1_pr,콩팥병(신장질환) 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DN1_pt,콩팥병(신장질환) 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,E_DM,당뇨망막병증 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,E_DME,당뇨황반부종 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,E_DME_l,당뇨황반부종 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,E_DME_r,당뇨황반부종 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,E_DM_l,당뇨망막병증 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,E_DM_r,당뇨망막병증 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_FAT,지방 에너지섭취비율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_BMI,체질량지수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_DMdr,검진당일 당뇨병 약 복용 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_DMfh1,당뇨병 의사진단 여부(부),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_DMfh2,당뇨병 의사진단 여부(모),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_DMfh3,당뇨병 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_HCHOL,고콜레스테롤혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_HDL_st2,HDL-콜레스테롤(보정값),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(19세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_HbA1c,당화혈색소,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_LDL_drct,LDL-콜레스테롤(직접검사),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_chol,총콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_glu,공복혈당,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_ht,신장,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_insulin,인슐린,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_insulin_etc,인슐린 장비분석범위,character,read_as_sas7bdat,variable
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_wc,허리둘레,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_wt,체중,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LQ4_07,(성인) 활동제한 사유: 당뇨병,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LQ_1EQL,EuroQoL : 운동능력,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_BTH_WT,출생시 체중,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,pa_aerobic,유산소신체활동실천율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,sm_presnt,현재흡연율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량: 동승 횟수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부: 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수: 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부: 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수: 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부: 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수: 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD1,(만12세이상) 평생음주경험,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD2,(만12세이상) 음주 시작 연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD2_1,(만12세이상) 한번에 마시는 음주량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD2_14,(만12세이상) 한번에 마시는 음주량(잔),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_61,1년간 타인의 음주로 인한 피해 여부: 소란,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_62,1년간 타인의 음주로 인한 피해 여부: 폭행,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_63,1년간 타인의 음주로 인한 피해 여부: 성추행,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_64,1년간 타인의 음주로 인한 피해 여부: 작업 또는 일상생활 중 사고,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_65,1년간 타인의 음주로 인한 피해 여부: 음주운전 사고,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_66,1년간 타인의 음주로 인한 피해 여부: 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BD7_67,1년간 타인의 음주로 인한 피해 여부: 기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BM13_1,치아손상 이유 : 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BO1_1,(성인) 1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BO2_1,(만6세이상) 1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS12_47_1,(성인) 궐련형 전자담배 흡연자 하루평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS12_47_2,(성인) 가끔 궐련형 전자담배 흡연자 최근 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS13,(성인) 공공장소실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS1_1,(성인) 평생 일반담배(궐련) 흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS2_1,(성인) 흡연 일반담배(궐련) 시작연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS3_1,(성인) 현재 일반담배(궐련) 흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS3_2,(성인) 하루평균 일반담배(궐련) 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS3_3,(성인) 가끔흡연자 최근 1달간 일반담배(궐련) 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_2,(성인) 과거흡연자 일반담배(궐련) 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 일반담배(궐련) 흡연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 일반담배(궐련) 흡연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_3,(성인) 과거흡연자 하루평균 일반담배(궐련) 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_4,(성인) 과거 일반담배(궐련) 흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_4_1,(성인) 과거 일반담배(궐련) 흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS6_4_2,(성인) 과거 일반담배(궐련) 흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_3,당뇨병혈당관리치료여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_31,당뇨병혈당관리치료: 인슐린 주사,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_32,당뇨병혈당관리치료: 당뇨병약,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_33,당뇨병혈당관리치료: 비약물 요법,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_34,당뇨병혈당관리치료: 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_35,당뇨병혈당관리치료: 기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_ag,당뇨병 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_dg,당뇨병 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_pr,당뇨병 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DE1_pt,당뇨병 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DH7_ag,당뇨망막병증 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DH7_dg,당뇨망막병증 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DH7_pr,당뇨망막병증 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DH7_pt,당뇨망막병증 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DN1_ag,콩팥병(신장질환) 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DN1_dg,콩팥병(신장질환) 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DN1_pr,콩팥병(신장질환) 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DN1_pt,콩팥병(신장질환) 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,E_DM,당뇨망막병증 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,E_DME,당뇨황반부종 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,E_DME_l,당뇨황반부종 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,E_DME_r,당뇨황반부종 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,E_DM_l,당뇨망막병증 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,E_DM_r,당뇨망막병증 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_FAT,지방 에너지섭취비율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_BMI,체질량지수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_DMdr,검진당일 당뇨병 약 복용 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_DMfh1,당뇨병 의사진단 여부(부),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_DMfh2,당뇨병 의사진단 여부(모),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_DMfh3,당뇨병 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_HCHOL,고콜레스테롤혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_HDL_st2,HDL-콜레스테롤(보정값),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(19세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_HbA1c,당화혈색소,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_LDL_drct,LDL-콜레스테롤(직접검사),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_chol,총콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_glu,공복혈당,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_ht,신장,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_insulin,인슐린,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_insulin_etc,인슐린 장비분석범위,character,read_as_sas7bdat,variable
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_wc,허리둘레,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_wt,체중,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LQ4_07,(성인) 활동제한 사유: 당뇨병,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LQ_1EQL,EuroQoL: 운동능력,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_BTH_WT,출생시 체중,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,pa_aerobic,유산소 신체활동 실천율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,sm_presnt,현재흡연율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_22,(성인) 1년간 음주운전차량: 동승 횟수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_1,(성인) 1년간 음주운전 여부: 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_2,(성인) 1년간 음주운전 횟수: 자전거,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_3,(성인) 1년간 음주운전 여부: 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_4,(성인) 1년간 음주운전 횟수: 오토바이,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_5,(성인) 1년간 음주운전 여부: 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BA2_2_6,(성인) 1년간 음주운전 횟수: 자동차,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD1,(만12세이상) 평생음주경험,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD1_11,(만12세이상) 1년간 음주빈도,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD2,(만12세이상) 음주 시작 연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD2_1,(만12세이상) 한번에 마시는 음주량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD2_14,(만12세이상) 한번에 마시는 음주량(잔),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_5,(성인) 1년간 음주문제 상담 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_61,1년간 타인의 음주로 인한 피해 여부: 소란,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_62,1년간 타인의 음주로 인한 피해 여부: 폭행,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_63,1년간 타인의 음주로 인한 피해 여부: 성추행,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_64,1년간 타인의 음주로 인한 피해 여부: 작업 또는 일상생활 중 사고,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_65,1년간 타인의 음주로 인한 피해 여부: 음주운전 사고,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_66,1년간 타인의 음주로 인한 피해 여부: 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BD7_67,1년간 타인의 음주로 인한 피해 여부: 기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BE5_1,1주일간 근력운동 일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BM13_1,치아손상 사유: 운동,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BO1_1,(성인) 1년간 체중 변화 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BO1_2,(성인) 1년간 체중 감소량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BO1_3,(성인) 1년간 체중 증가량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BO2_1,(만6세이상) 1년간 체중 조절 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS10_2,(청소년) 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS10_3,(청소년) 1달간 하루 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS12_47_1,(성인) 궐련형 전자담배 흡연자 하루평균 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS12_47_2,(성인) 가끔 궐련형 전자담배 흡연자 최근 1달간 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS13,(성인) 공공장소실내 간접흡연 노출여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS1_1,(성인) 평생 일반담배(궐련) 흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS2_1,(성인) 흡연 일반담배(궐련) 시작연령,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS3_1,(성인) 현재 일반담배(궐련) 흡연 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS3_2,(성인) 하루평균 일반담배(궐련) 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS3_3,(성인) 가끔흡연자 최근 1달간 일반담배(궐련) 흡연일수,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_2,(성인) 과거흡연자 일반담배(궐련) 흡연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_2_1,(성인) 과거흡연자 일반담배(궐련) 흡연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_2_2,(성인) 과거흡연자 일반담배(궐련) 흡연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_3,(성인) 과거흡연자 하루평균 일반담배(궐련) 흡연량,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_4,(성인) 과거 일반담배(궐련) 흡연자 금연기간(월 환산),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_4_1,(성인) 과거 일반담배(궐련) 흡연자 금연기간(연),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS6_4_2,(성인) 과거 일반담배(궐련) 흡연자 금연기간(월),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS8_2,(성인) 직장실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,BS9_2,(성인) 가정실내 간접흡연 노출 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_3,당뇨병혈당관리치료여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_31,당뇨병혈당관리치료: 인슐린 주사,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_32,당뇨병혈당관리치료: 당뇨병약,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_33,당뇨병혈당관리치료: 비약물 요법,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_34,당뇨병혈당관리치료: 기타,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_35,당뇨병혈당관리치료: 기타상세,character,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_ag,당뇨병 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_dg,당뇨병 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_pr,당뇨병 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DE1_pt,당뇨병 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DH7_ag,당뇨망막병증 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DH7_dg,당뇨망막병증 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DH7_pr,당뇨망막병증 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DH7_pt,당뇨망막병증 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DN1_ag,콩팥병(신장질환) 진단시기,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DN1_dg,콩팥병(신장질환) 의사진단 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DN1_pr,콩팥병(신장질환) 현재 유병 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DN1_pt,콩팥병(신장질환) 치료,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_DM,당뇨망막병증 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_DME,당뇨황반부종 유병여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_DME_l,당뇨황반부종 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_DME_r,당뇨황반부종 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_DM_l,당뇨망막병증 상세_좌안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,E_DM_r,당뇨망막병증 상세_우안,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_FAT,지방 에너지섭취비율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_BMI,체질량지수,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_BMI_pct,소아청소년 체질량지수 백분위수(2-18세),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_DM_HbA1c,당뇨병(당화혈색소 포함) 유병여부(19세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_DMdr,검진당일 당뇨병 약 복용 여부,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_DMfh1,당뇨병 의사진단 여부(부),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_DMfh2,당뇨병 의사진단 여부(모),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_DMfh3,당뇨병 의사진단 여부(형제자매),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_HCHOL,고콜레스테롤혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_HDL_st2,HDL-콜레스테롤(보정값),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(19세이상),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_HbA1c,당화혈색소,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_LDL_drct,LDL-콜레스테롤(직접검사),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_chol,총콜레스테롤,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_glu,공복혈당,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_ht,신장,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_insulin,인슐린,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_wc,허리둘레,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_wt,체중,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LQ4_07,(성인) 활동제한 사유: 당뇨병,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,T_VHIT_COR_L,교정성 단속운동(좌측),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,T_VHIT_COR_R,교정성 단속운동(우측),numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_BTH_WT,출생 시 체중,numeric,read_as_sas7bdat,label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,dr_month,월간음주율,numeric,read_as_sas7bdat,variable_and_label
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,pa_aerobic,유산소 신체활동 실천율,numeric,read_as_sas7bdat,variable
+metabolic_or_covariate,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,sm_presnt,현재흡연율,numeric,read_as_sas7bdat,variable_and_label

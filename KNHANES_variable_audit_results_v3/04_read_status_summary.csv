@@ -1,0 +1,10 @@
+file_name,extension,read_status,n_items
+hn14_all.sas7bdat,sas7bdat,read_as_sas7bdat,764
+hn15_all.sas7bdat,sas7bdat,read_as_sas7bdat,804
+hn16_all.sas7bdat,sas7bdat,read_as_sas7bdat,822
+hn16_pam.sas7bdat,sas7bdat,read_as_sas7bdat,12
+hn17_all.sas7bdat,sas7bdat,read_as_sas7bdat,899
+hn18_all.sas7bdat,sas7bdat,read_as_sas7bdat,836
+hn19_all.sas7bdat,sas7bdat,read_as_sas7bdat,930
+hn20_all.sas7bdat,sas7bdat,read_as_sas7bdat,877
+hn21_all.sas7bdat,sas7bdat,read_as_sas7bdat,882

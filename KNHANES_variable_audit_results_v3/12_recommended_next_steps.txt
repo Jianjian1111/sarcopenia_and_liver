@@ -1,0 +1,18 @@
+KNHANES unzip + variable audit v3 completed.
+
+First inspect:
+  02_extension_summary.csv
+  04_read_status_summary.csv
+  11_detection_summary.csv
+
+Then send these files:
+  06_grip_sarcopenia_candidate_variables.csv
+  07_liver_candidate_variables.csv
+  08_metabolic_candidate_variables.csv
+  09_survey_design_candidate_variables.csv
+  11_detection_summary.csv
+
+If detection summary is still all FALSE:
+  1. Check 02_extension_summary.csv.
+  2. If only .sas files are present, your ZIP files contain SAS scripts but not data.
+  3. If .sas7bdat or .xpt files are present but failed to read, send 04_read_status_summary.csv.

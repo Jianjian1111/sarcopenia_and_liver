@@ -1,0 +1,768 @@
+category,file_name,extension,file,variable,label,class,read_status,matched_text
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_CEREAL,[잡곡섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_CHO,[탄수화물 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_DAIRY,[우유 및 유제품 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_EN,[에너지섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_FFRUIT,[생과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_NA,[나트륨 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_PROTF,"[고기, 생선, 달걀, 콩류 섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_SFA,[포화지방산에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_SWEET,"[당류, 음료류의 에너지섭취비율] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_TFRUIT,[총과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_TVEG,[총채소섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HEI_VEG,"[김치, 장아찌류를 제외한 채소섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LK_EDU,영양교육 여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LK_LB_CO,영양표시 인지여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LK_LB_EF,영양표시 영향여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LK_LB_IT,영양표시 중 관심영양소,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,LK_LB_US,영양표시 이용여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_BR,식품섭취조사 1일전 아침결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_DN,식품섭취조사 1일전 저녁결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_DN_FQ,저녁식사 횟수,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_DN_TO,저녁식사 동반여부,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_DN_WHO,저녁식사 동반대상,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_LN,식품섭취조사 1일전 점심결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_LN_FQ,점심식사 횟수,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_LN_TO,점심식사 동반여부,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,L_LN_WHO,점심식사 동반대상,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_B1,티아민섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_B2,리보플라빈섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_BFD_Y,모유수유여부(영유아),numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_CA,칼슘섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_CAROT,카로틴섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_CHO,탄수화물섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_DAY,영양조사를실시한요일,character,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_DIET,식이요법여부,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_DIET_WHY,식이요법상세이유,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_DT_DS,식이요법이유_질병명,character,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_DT_ETC,식이요법이유_기타,character,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_DUSUAL,평소식사량과비교,character,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_EN,에너지섭취량(Kcal),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_FAT,지방섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_FE,철섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_INTK,식품섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_K,칼륨섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_MUFA,단일불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_N3,n-3계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_N6,n-6계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_NA,나트륨섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_NIAC,나이아신섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_PHOS,인섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_PRG,임신수유여부,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_PROT,단백질섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_PUFA,다가불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_RETIN,레티놀섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_SFA,포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_VA,비타민A섭취량(μgRE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_VITC,비타민C섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_WATER,수분섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_WAT_C,물섭취량(컵),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_chol,콜레스테롤섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,N_tdf,식이섬유섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,TH_deli,출산 이후 미역국 섭취여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,TH_deli_1,출산 이후 미역국 섭취 기간,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_SUP_KD3,3.유산균영양제/정장제,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_SUP_KD4,4.초유영양제,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_SUP_YN,영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,Y_WN_ST,이유보충식 시작시기(개월),numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,town_t,동읍면,numeric,read_as_sas7bdat,variable
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_ntr,영양 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_pfnt,"폐기능,영양 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_pftrnt,"폐기능,갑상선·비타민D,영양 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_tot,"설문,검진,영양 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_trnt,"갑상선·비타민D,영양 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_CEREAL,[잡곡섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_CHO,[탄수화물 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_DAIRY,[우유 및 유제품 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_EN,[에너지섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_FFRUIT,[생과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_NA,[나트륨 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_PROTF,"[고기, 생선, 달걀, 콩류 섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_SFA,[포화지방산에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_SWEET,"[당류, 음료류의 에너지섭취비율] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_TFRUIT,[총과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_TVEG,[총채소섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HEI_VEG,"[김치, 장아찌류를 제외한 채소섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LK_EDU,영양교육 여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LK_LB_CO,영양표시 인지여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LK_LB_EF,영양표시 영향여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LK_LB_IT,영양표시 중 관심영양소,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,LK_LB_US,영양표시 이용여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_BR,식품섭취조사 1일전 아침결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_DN,식품섭취조사 1일전 저녁결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_DN_FQ,저녁식사 횟수,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_DN_TO,저녁식사 동반여부,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_DN_WHO,저녁식사 동반대상,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_LN,식품섭취조사 1일전 점심결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_LN_FQ,점심식사 횟수,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_LN_TO,점심식사 동반여부,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,L_LN_WHO,점심식사 동반대상,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_B1,티아민섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_B2,리보플라빈섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_BFD_Y,모유수유여부(영유아),numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_CA,칼슘섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_CAROT,카로틴섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_CHO,탄수화물섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_CHOL,콜레스테롤섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_DAY,영양조사를실시한요일,character,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_DIET,식이요법여부,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_DIET_WHY,식이요법상세이유,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_DT_DS,식이요법이유_질병명,character,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_DT_ETC,식이요법이유_기타,character,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_DUSUAL,평소식사량과비교,character,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_EN,에너지섭취량(Kcal),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_FAT,지방섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_FE,철섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_INTK,식품섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_K,칼륨섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_MUFA,단일불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_N3,n-3계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_N6,n-6계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_NA,나트륨섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_NIAC,나이아신섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_PHOS,인섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_PRG,임신수유여부,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_PROT,단백질섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_PUFA,다가불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_RETIN,레티놀섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_SFA,포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_TDF,식이섬유섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_VA,비타민A섭취량(μgRE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_VITC,비타민C섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_WATER,수분섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,N_WAT_C,물섭취량(컵),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,TH_deli,출산 이후 미역국 섭취여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,TH_deli_1,출산 이후 미역국 섭취 기간,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_SUP_KD3,3.유산균영양제/정장제,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_SUP_KD4,4.초유영양제,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_SUP_YN,영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,Y_WN_ST,이유보충식 시작시기(개월),numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,town_t,동읍면,numeric,read_as_sas7bdat,variable
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_pftrnt,"폐기능,갑상선,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_tot,"설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_trnt,"갑상선,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_CEREAL,[잡곡섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_CHO,[탄수화물 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_DAIRY,[우유 및 유제품 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_EN,[에너지섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_FFRUIT,[생과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_NA,[나트륨 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_PROTF,"[고기, 생선, 달걀, 콩류 섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_SFA,[포화지방산에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_SWEET,"[당류, 음료류 에너지섭취비율] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_TFRUIT,[총과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_TVEG,[총채소섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HEI_VEG,"[김치, 장아찌류를 제외한 채소섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LK_EDU,영양교육 여부,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LK_LB_CO,영양표시 인지여부,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LK_LB_EF,영양표시 영향여부,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LK_LB_IT,영양표시 중 관심영양소,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,LK_LB_US,영양표시 이용여부,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_BR,식품섭취조사 1일 전 아침결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_DN,식품섭취조사 1일 전 저녁결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_DN_FQ,최근 1년동안 1주 동안 저녁식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_DN_TO,최근 1년 동안 저녁식사 시 가족 및 가족 외 사람과의 동반 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_DN_WHO,최근 1년 동안 저녁식사 시 동반 대상,numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_LN,식품섭취조사 1일 전 점심결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_LN_FQ,최근 1년동안 1주 동안 점심식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_LN_TO,최근 1년 동안 점심식사 시 가족 및 가족 외 사람과의 동반 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,L_LN_WHO,최근 1년 동안 점심식사 시 동반 대상,numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_B1,티아민 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_B2,리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_BFD_Y,모유 수유여부(영유아),numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_CA,칼슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_CAROT,베타카로틴 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_CHO,탄수화물 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_DAY,영양조사 요일,character,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_DIET,식사요법 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_DIET_WHY,식사요법 이유,numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_DT_DS,식사요법 이유_질환,character,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_DT_ETC,식사요법 이유_기타,character,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_DUSUAL,평소 식사량과 비교,character,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_EN,에너지 섭취량(kcal),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_FE,철 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_FOLATE,엽산 섭취량(μgDFE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_INTK,식품섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_K,칼륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_MG,마그네슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_MUFA,단일불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_N3,n-3계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_N6,n-6계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_NA,나트륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_NIAC,나이아신 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_PHOS,인 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_PRG,임신 및 수유여부(가임기여성),numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_PROT,단백질 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_PUFA,다가불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_RETIN,레티놀 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_SFA,포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_SUGAR,당 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_TDF,식이섬유 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_VA,비타민A(레티놀 당량) 섭취량(μgRE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_VA_RAE,비타민A(레티놀 활성 당량) 섭취량(μgRAE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_VITC,비타민C 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_VITD,비타민D 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_VITE,비타민E 섭취량(mg α-TE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_WATER,수분 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_WAT_C,물 섭취량(컵),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,N_ZN,아연 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_SUP_KD3,유산균영양제/정장제,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_SUP_KD4,초유영양제,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_SUP_YN,영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,Y_WN_ST,이유보충식 시작시기(개월),numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,town_t,"동읍면(1=동,2=읍면)",numeric,read_as_sas7bdat,variable
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_hmnt,"중금속,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_nnnt,"NNAL,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pfhmnt,"폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pfvtnt,"폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_tot,"설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_vtnt,"비타민,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_CEREAL,[잡곡섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_CHO,[탄수화물 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_DAIRY,[우유 및 유제품 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_EN,[에너지섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_FFRUIT,[생과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_NA,[나트륨 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_PROTF,"[고기, 생선, 달걀, 콩류 섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_SFA,[포화지방산에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_SWEET,"[당류, 음료류 에너지섭취비율] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_TFRUIT,[총과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_TVEG,[총채소섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HEI_VEG,"[김치, 장아찌류를 제외한 채소섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LK_EDU,영양교육 여부,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LK_LB_CO,영양표시 인지여부,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LK_LB_EF,영양표시 영향여부,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LK_LB_IT,영양표시 중 관심영양소,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,LK_LB_US,영양표시 이용여부,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_BR,식품섭취조사 1일 전 아침결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_DN,식품섭취조사 1일 전 저녁결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_DN_FQ,최근 1년동안 1주 동안 저녁식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_DN_TO,최근 1년 동안 저녁식사 시 가족 및 가족 외 사람과의 동반 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_DN_WHO,최근 1년 동안 저녁식사 시 동반 대상,numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_LN,식품섭취조사 1일 전 점심결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_LN_FQ,최근 1년동안 1주 동안 점심식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_LN_TO,최근 1년 동안 점심식사 시 가족 및 가족 외 사람과의 동반 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,L_LN_WHO,최근 1년 동안 점심식사 시 동반 대상,numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_B1,티아민 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_B2,리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_BFD_Y,모유 수유여부(영유아),numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_CA,칼슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_CAROT,베타카로틴 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_CHO,탄수화물 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_DAY,영양조사 요일,character,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_DIET,식사요법 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_DIET_WHY,식사요법 이유,numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_DT_DS,식사요법 이유_질환,character,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_DT_ETC,식사요법 이유_기타,character,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_DUSUAL,평소 식사량과 비교,character,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_EN,에너지 섭취량(kcal),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_FE,철 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_FOLATE,엽산 섭취량(μgDFE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_INTK,식품섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_K,칼륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_MG,마그네슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_MUFA,단일불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_N3,n-3계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_N6,n-6계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_NA,나트륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_NIAC,나이아신 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_PHOS,인 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_PRG,임신 및 수유여부(가임기여성),numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_PROT,단백질 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_PUFA,다가불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_RETIN,레티놀 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_SFA,포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_SUGAR,당 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_TDF,식이섬유 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_VA,비타민A(레티놀 당량) 섭취량(μgRE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_VA_RAE,비타민A(레티놀 활성 당량) 섭취량(μgRAE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_VITC,비타민C 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_VITD,비타민D 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_VITE,비타민E 섭취량(mg α-TE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_WATER,수분 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_WAT_C,물 섭취량(컵),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,N_ZN,아연 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_SUP_KD3,유산균영양제/정장제,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_SUP_KD4,초유영양제,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_SUP_YN,영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,Y_WN_ST,이유보충식 시작시기(개월),numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,town_t,"동읍면(1=동,2=읍면)",numeric,read_as_sas7bdat,variable
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1hmnt,"안검사,중금속,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1nt,"안검사,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1pfnt,"안검사,폐기능,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_hmnt,"중금속,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_nnnt,"NNAL,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pfhmnt,"폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pfvtnt,"폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_tot1nt,"안검사,폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_vtnt,"비타민,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_CEREAL,[잡곡섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_CHO,[탄수화물 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_DAIRY,[우유 및 유제품 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_EN,[에너지섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_FAT,[지방 에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_FFRUIT,[생과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_NA,[나트륨 섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_PROTF,"[고기, 생선, 달걀, 콩류 섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_SFA,[포화지방산에너지섭취비율] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_SWEET,"[당류, 음료류 에너지섭취비율] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_TFRUIT,[총과일섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_TVEG,[총채소섭취] 항목의 점수,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HEI_VEG,"[김치, 장아찌류를 제외한 채소섭취] 항목의 점수",numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(10세이상),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LK_EDU,영양교육 여부,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LK_LB_CO,영양표시 인지여부,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LK_LB_EF,영양표시 영향여부,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LK_LB_IT,영양표시 중 관심영양소,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,LK_LB_US,영양표시 이용여부,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_BR,식품섭취조사 1일 전 아침결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_DN,식품섭취조사 1일 전 저녁결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_DN_FQ,최근 1년동안 1주 동안 저녁식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_DN_TO,최근 1년 동안 저녁식사 시 가족 및 가족 외 사람과의 동반 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_DN_WHO,최근 1년 동안 저녁식사 시 동반 대상,numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_LN,식품섭취조사 1일 전 점심결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_LN_FQ,최근 1년동안 1주 동안 점심식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_LN_TO,최근 1년 동안 점심식사 시 가족 및 가족 외 사람과의 동반 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,L_LN_WHO,최근 1년 동안 점심식사 시 동반 대상,numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_B1,티아민 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_B2,리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_BFD_Y,모유 수유여부(영유아),numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_CA,칼슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_CAROT,베타카로틴 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_CHO,탄수화물 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_DAY,영양조사 요일,character,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_DIET,식사요법 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_DIET_WHY,식사요법 이유,numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_DT_DS,식사요법 이유_질환,character,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_DT_ETC,식사요법 이유_기타,character,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_DUSUAL,평소 식사량과 비교,character,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_EN,에너지 섭취량(kcal),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_FE,철 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_FOLATE,엽산 섭취량(μgDFE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_INTK,식품섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_K,칼륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_MG,마그네슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_MUFA,단일불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_N3,n-3계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_N6,n-6계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_NA,나트륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_NIAC,나이아신 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_PHOS,인 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_PRG,임신 및 수유여부(가임기여성),numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_PROT,단백질 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_PUFA,다가불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_RETIN,레티놀 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_SFA,포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_SUGAR,당 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_TDF,식이섬유 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_VA,비타민A(레티놀 당량) 섭취량(μgRE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_VA_RAE,비타민A(레티놀 활성 당량) 섭취량(μgRAE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_VITC,비타민C 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_VITD,비타민D 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_VITE,비타민E 섭취량(mg α-TE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_WATER,수분 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_WAT_C,물 섭취량(컵),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,N_ZN,아연 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,TLS_B1,식이보충제를 통한 조사 1일 전 티아민 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,TLS_B2,식이보충제를 통한 조사 1일 전 리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,TLS_CA,식이보충제를 통한 조사 1일 전 칼슘 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,TLS_FE,식이보충제를 통한 조사 1일 전 철 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,TLS_NIAC,식이보충제를 통한 조사 1일 전 나이아신 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,TLS_PHOS,식이보충제를 통한 조사 1일 전 인 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,TLS_VA,식이보충제를 통한 조사 1일 전 비타민A 섭취량(μg RAE),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,TLS_VITC,식이보충제를 통한 조사 1일 전 비타민C 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_SUP_KD3,유산균영양제/정장제,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_SUP_KD4,초유영양제,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_SUP_YN,영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,Y_WN_ST,이유보충식 시작시기(개월),numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,town_t,"동읍면(1=동,2=읍면)",numeric,read_as_sas7bdat,variable
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_nnnt,"NNAL,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_pfvtnt,"폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_vtnt,"비타민,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_CAFFEINE,최근 1년 동안 음료 섭취 빈도_에너지음료_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_COFFEE,최근 1년 동안 음료 섭취 빈도_커피(무가당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_CWATER,최근 1년 동안 음료 섭취 빈도_탄산수_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_FVJUICE,최근 1년 동안 음료 섭취 빈도_과일주스(무가당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_MILK,최근 1년 동안 음료 섭취 빈도_흰우유_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_SCOFFEE,최근 1년 동안 음료 섭취 빈도_커피(당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_SFVJUICE,최근 1년 동안 음료 섭취 빈도_과일주스(당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_SMILK,최근 1년 동안 음료 섭취 빈도_가공우유_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_SODA,최근 1년 동안 음료 섭취 빈도_탄산음료_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_SPORTS,최근 1년 동안 음료 섭취 빈도_스포츠음료_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_STEA,최근 1년 동안 음료 섭취 빈도_차(당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_TEA,최근 1년 동안 음료 섭취 빈도_차(무가당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DA_YOGURT,최근 1년 동안 음료 섭취 빈도_발효음료_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_CAFFEINE,최근 1년 동안 음료 섭취 빈도_에너지음료_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_COFFEE,최근 1년 동안 음료 섭취 빈도_커피(무가당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_CWATER,최근 1년 동안 음료 섭취 빈도_탄산수_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_FVJUICE,최근 1년 동안 음료 섭취 빈도_과일주스(무가당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_MILK,최근 1년 동안 음료 섭취 빈도_흰우유_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_SCOFFEE,최근 1년 동안 음료 섭취 빈도_커피(당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_SFVJUICE,최근 1년 동안 음료 섭취 빈도_과일주스(당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_SMILK,최근 1년 동안 음료 섭취 빈도_가공우유_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_SODA,최근 1년 동안 음료 섭취 빈도_탄산음료_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_SPORTS,최근 1년 동안 음료 섭취 빈도_스포츠음료_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_STEA,최근 1년 동안 음료 섭취 빈도_차(당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_TEA,최근 1년 동안 음료 섭취 빈도_차(무가당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,DQ_YOGURT,최근 1년 동안 음료 섭취 빈도_발효음료_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_CEREAL,잡곡 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_CHO,탄수화물 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_DAIRY,우유 및 유제품 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_EN,에너지 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_FAT,지방 에너지섭취비율,numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_FFRUIT,생 과일 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_NA,나트륨 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_PROTF,"고기, 생선, 달걀, 콩류 섭취",numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_SFA,포화지방산 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_SUGAR,당 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_TFRUIT,총 과일 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_TVEG,총 채소 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HEI_VEG,"김치, 장아찌류를 제외한 채소 섭취",numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_insulin_etc,인슐린 장비분석범위,character,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LK_EDU,영양교육 여부,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LK_LB_CO,영양표시 인지여부,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LK_LB_EF,영양표시 영향여부,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LK_LB_IT,영양표시 중 관심영양소,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LK_LB_US,영양표시 이용여부,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LS_FRUIT,최근 1년 동안 과일 섭취 빈도,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LS_VEG1,"최근 1년 동안 채소류, 버섯류, 해조류  섭취 빈도(김치 포함)",numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,LS_VEG2,"최근 1년 동안 채소류, 버섯류, 해조류  섭취 빈도(김치 제외)",numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_BR,식품섭취조사 1일 전 아침결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_DN,식품섭취조사 1일 전 저녁결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_DN_FQ,최근 1년동안 1주 동안 저녁식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_DN_TO,최근 1년 동안 저녁식사 시 가족 및 가족 외 사람과의 동반여부,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_DN_WHO,최근 1년 동안 저녁식사 시 동반대상,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_LN,식품섭취조사 1일 전 점심결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_LN_FQ,최근 1년동안 1주 동안 점심식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_LN_TO,최근 1년 동안 점심식사 시 가족 및 가족 외 사람과의 동반여부,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,L_LN_WHO,최근 1년 동안 점심식사 시 동반대상,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_B1,티아민 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_B2,리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_BFD_Y,모유수유 여부(만1~3세),numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_CA,칼슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_CAROT,베타카로틴 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_CHO,탄수화물 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_DAY,영양조사 요일,character,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_DIET,식사요법 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_DIET_WHY,식사요법 이유,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_DT_DS,식사요법 이유_질환,character,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_DT_ETC,식사요법 이유_기타,character,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_DUSUAL,평소 식사량과 비교,character,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_EN,에너지 섭취량(kcal),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_FE,철 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_FOLATE,엽산 섭취량(μgDFE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_INTK,식품섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_K,칼륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_MG,마그네슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_MUFA,단일불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_N3,n-3계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_N6,n-6계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_NA,나트륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_NIAC,나이아신 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_PHOS,인 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_PRG,임신 및 수유 여부(가임기여성),numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_PROT,단백질 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_PUFA,다가불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_RETIN,레티놀 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_SFA,포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_SUGAR,당 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_TDF,식이섬유 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_VA_RAE,비타민A(레티놀 활성 당량) 섭취량(μgRAE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_VITC,비타민C 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_VITD,비타민D 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_VITE,비타민E 섭취량(mg α-TE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_WATER,수분 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_WAT_C,물 섭취량(컵),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,N_ZN,아연 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,TLS_B1,식이보충제를 통한 조사 1일 전 티아민 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,TLS_B2,식이보충제를 통한 조사 1일 전 리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,TLS_CA,식이보충제를 통한 조사 1일 전 칼슘 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,TLS_FE,식이보충제를 통한 조사 1일 전 철 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,TLS_NIAC,식이보충제를 통한 조사 1일 전 나이아신 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,TLS_PHOS,식이보충제를 통한 조사 1일 전 인 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,TLS_VA,식이보충제를 통한 조사 1일 전 비타민A 섭취량(μg RAE),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,TLS_VITC,식이보충제를 통한 조사 1일 전 비타민C 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,T_Q_VN_1,이명 지속여부,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,T_Q_VN_2,이명 주관적 수준,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_SUP_KD3,3.유산균영양제/정장제,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_SUP_KD4,4.초유영양제,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_SUP_YN,영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,Y_WN_ST,이유보충식 시작시기(개월),numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,town_t,동읍면,numeric,read_as_sas7bdat,variable
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_ex1nt,"이비인후,영양검사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_igent,알레르겐검사 & 영양조사 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_oent,"구강검진,영양검사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_CAFFEINE,최근 1년 동안 음료 섭취 빈도_에너지음료_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_COFFEE,최근 1년 동안 음료 섭취 빈도_커피(무가당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_CWATER,최근 1년 동안 음료 섭취 빈도_탄산수_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_FVJUICE,최근 1년 동안 음료 섭취 빈도_과일주스(무가당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_MILK,최근 1년 동안 음료 섭취 빈도_흰우유_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_SCOFFEE,최근 1년 동안 음료 섭취 빈도_커피(당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_SFVJUICE,최근 1년 동안 음료 섭취 빈도_과일주스(당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_SMILK,최근 1년 동안 음료 섭취 빈도_가공우유_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_SODA,최근 1년 동안 음료 섭취 빈도_탄산음료_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_SPORTS,최근 1년 동안 음료 섭취 빈도_스포츠음료_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_STEA,최근 1년 동안 음료 섭취 빈도_차(당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_TEA,최근 1년 동안 음료 섭취 빈도_차(무가당)_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DA_YOGURT,최근 1년 동안 음료 섭취 빈도_발효음료_섭취량(cc),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_CAFFEINE,최근 1년 동안 음료 섭취 빈도_에너지음료_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_COFFEE,최근 1년 동안 음료 섭취 빈도_커피(무가당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_CWATER,최근 1년 동안 음료 섭취 빈도_탄산수_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_FVJUICE,최근 1년 동안 음료 섭취 빈도_과일주스(무가당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_MILK,최근 1년 동안 음료 섭취 빈도_흰우유_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_SCOFFEE,최근 1년 동안 음료 섭취 빈도_커피(당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_SFVJUICE,최근 1년 동안 음료 섭취 빈도_과일주스(당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_SMILK,최근 1년 동안 음료 섭취 빈도_가공우유_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_SODA,최근 1년 동안 음료 섭취 빈도_탄산음료_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_SPORTS,최근 1년 동안 음료 섭취 빈도_스포츠음료_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_STEA,최근 1년 동안 음료 섭취 빈도_차(당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_TEA,최근 1년 동안 음료 섭취 빈도_차(무가당)_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,DQ_YOGURT,최근 1년 동안 음료 섭취 빈도_발효음료_섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_CEREAL,잡곡 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_CHO,탄수화물 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_DAIRY,우유 및 유제품 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_EN,에너지 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_FAT,지방 에너지섭취비율,numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_FFRUIT,생 과일 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_NA,나트륨 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_PROTF,"고기, 생선, 달걀, 콩류 섭취",numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_SFA,포화지방산 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_SUGAR,당 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_TFRUIT,총 과일 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_TVEG,총 채소 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HEI_VEG,"김치, 장아찌류를 제외한 채소 섭취",numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_insulin_etc,인슐린 장비분석범위,character,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LK_EDU,영양교육 여부,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LK_LB_CO,영양표시 인지여부,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LK_LB_EF,영양표시 영향여부,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LK_LB_IT,영양표시 중 관심영양소,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LK_LB_US,영양표시 이용여부,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LS_FRUIT,최근 1년 동안 과일 섭취 빈도,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LS_VEG1,"최근 1년 동안 채소류, 버섯류, 해조류  섭취 빈도(김치 포함)",numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,LS_VEG2,"최근 1년 동안 채소류, 버섯류, 해조류  섭취 빈도(김치 제외)",numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_BR,식품섭취조사 1일 전 아침결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_DN,식품섭취조사 1일 전 저녁결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_DN_FQ,최근 1년동안 1주 동안 저녁식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_DN_TO,최근 1년 동안 저녁식사 시 가족 및 가족 외 사람과의 동반여부,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_DN_WHO,최근 1년 동안 저녁식사 시 동반대상,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_LN,식품섭취조사 1일 전 점심결식여부,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_LN_FQ,최근 1년동안 1주 동안 점심식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_LN_TO,최근 1년 동안 점심식사 시 가족 및 가족 외 사람과의 동반여부,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,L_LN_WHO,최근 1년 동안 점심식사 시 동반대상,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_B1,티아민 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_B2,리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_BFD_Y,모유수유 여부(만1~3세),numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_CA,칼슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_CAROT,베타카로틴 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_CHO,탄수화물 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_DAY,영양조사 요일,character,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_DIET,식사요법 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_DIET_WHY,식사요법 이유,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_DT_DS,식사요법 이유_질환,character,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_DT_ETC,식사요법 이유_기타,character,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_DUSUAL,평소 식사량과 비교,character,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_EN,에너지 섭취량(kcal),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_FE,철 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_FOLATE,엽산 섭취량(μgDFE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_INTK,식품섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_K,칼륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_MG,마그네슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_MUFA,단일불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_N3,n-3계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_N6,n-6계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_NA,나트륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_NIAC,나이아신 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_PHOS,인 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_PRG,임신 및 수유 여부(가임기여성),numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_PROT,단백질 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_PUFA,다가불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_RETIN,레티놀 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_SFA,포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_SUGAR,당 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_TDF,식이섬유 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_VA_RAE,비타민A(레티놀 활성 당량) 섭취량(μgRAE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_VITC,비타민C 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_VITD,비타민D 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_VITE,비타민E 섭취량(mg α-TE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_WATER,수분 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_WAT_C,물 섭취량(컵),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,N_ZN,아연 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,O_BR_N_L,하악 고정성가공의치 필요단위 수,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,O_BR_N_U,상악 고정성가공의치 필요단위 수,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,TLS_B1,식이보충제를 통한 조사 1일 전 티아민 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,TLS_B2,식이보충제를 통한 조사 1일 전 리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,TLS_CA,식이보충제를 통한 조사 1일 전 칼슘 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,TLS_FE,식이보충제를 통한 조사 1일 전 철 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,TLS_NIAC,식이보충제를 통한 조사 1일 전 나이아신 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,TLS_PHOS,식이보충제를 통한 조사 1일 전 인 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,TLS_VA,식이보충제를 통한 조사 1일 전 비타민A 섭취량(μg RAE),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,TLS_VITC,식이보충제를 통한 조사 1일 전 비타민C 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,T_Q_VN_1,이명 지속여부,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,T_Q_VN_2,이명 주관적 수준,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_SUP_KD3,3.유산균영양제/정장제,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_SUP_KD4,4.초유영양제,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_SUP_YN,영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,Y_WN_ST,이유보충식 시작시기(개월),numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,town_t,동읍면,numeric,read_as_sas7bdat,variable
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_oent,"구강검진,영양 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_CAFFEINE,[에너지음료]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_COFFEE,[당이 첨가되지 않은 커피]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_CWATER,[탄산수]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_FVJUICE,"[당이 첨가되지 않은 과일주스, 채소주스]의 1회 평균섭취량",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_MILK,[흰우유]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_SCOFFEE,[당이 첨가된 커피]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_SFVJUICE,"[당이 첨가된 과일주스, 채소주스]의 1회 평균섭취량",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_SMILK,[가공우유]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_SODA,[탄산음료]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_SPORTS,[스포츠음료]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_STEA,[당이 첨가된 차류]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_TEA,[당이 첨가되지 않은 차류]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DA_YOGURT,[요구르트]의 1회 평균섭취량,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_CAFFEINE,[에너지음료]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_COFFEE,[당이 첨가되지 않은 커피]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_CWATER,[탄산수]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_FVJUICE,"[당이 첨가되지 않은 과일주스, 채소주스]의 최근 1년간 평균섭취빈도",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_MILK,[흰우유]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SCOFFEE,[당이 첨가된 커피]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SFVJUICE,"[당이 첨가된 과일주스, 채소주스]의 최근 1년간 평균섭취빈도",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SMILK,[가공우유]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SODA,[탄산음료]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_SPORTS,[스포츠음료]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_STEA,[당이 첨가된 차류]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_TEA,[당이 첨가되지 않은 차류]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,DQ_YOGURT,[요구르트]의 최근 1년간 평균섭취빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_CEREAL,잡곡 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_CHO,탄수화물 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_DAIRY,우유 및 유제품 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_EN,에너지 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_FAT,지방 에너지섭취비율,numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_FFRUIT,생 과일 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_NA,나트륨 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_PROTF,"고기, 생선, 달걀, 콩류 섭취",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_SFA,포화지방산 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_SUGAR,당 에너지섭취비율,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_TFRUIT,총 과일 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_TVEG,총 채소 섭취,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HEI_VEG,"김치, 장아찌류를 제외한 채소 섭취",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_HTG,고중성지방혈증 유병여부(19세이상),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_TG,중성지방,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LK_EDU,최근 1년 동안 영양교육 및 상담 경험 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LK_LB_CO,영양표시 인지 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LK_LB_EF,영양표시 영향 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LK_LB_IT,영양표시 중 관심 영양소,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LK_LB_US,영양표시 이용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LS_FRUIT,최근 1년동안 평균 과일류 섭취 빈도,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LS_VEG1,"최근 1년동안 평균 채소류(김치 및 장아찌 포함), 버섯류, 해조류 섭취 빈도",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,LS_VEG2,"최근 1년동안 평균 채소류(김치 및 장아찌 제외), 버섯류, 해조류 섭취 빈도",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_BR,식품섭취조사 1일 전 아침결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_DN,식품섭취조사 1일 전 저녁결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_DN_FQ,최근 1년동안 1주 동안 저녁식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_DN_TO,최근 1년 동안 저녁식사 시 가족 및 가족 외 사람과의 동반 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_DN_WHO,최근 1년 동안 저녁식사 시 동반 대상,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_LN,식품섭취조사 1일 전 점심결식 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_LN_FQ,최근 1년동안 1주 동안 점심식사 빈도,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_LN_TO,최근 1년 동안 점심식사 시 가족 및 가족 외 사람과의 동반 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,L_LN_WHO,최근 1년 동안 점심식사 시 동반 대상,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_B1,티아민 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_B2,리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_BFD_Y,모유 수유여부(영유아),numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_CA,칼슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_CAROT,베타카로틴 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_CHO,탄수화물 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_CHOL,콜레스테롤 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_DAY,영양조사 요일,character,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_DIET,식사요법 여부,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_DIET_WHY,식사요법 이유,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_DT_DS,식사요법 이유_질환,character,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_DT_ETC,식사요법 이유_기타,character,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_DUSUAL,평소 식사량과 비교,character,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_EN,에너지 섭취량(Kcal),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_FAT,지방 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_FE,철 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_FOLATE,엽산 섭취량(μgDFE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_INTK,식품 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_K,칼륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_MG,마그네슘 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_MUFA,단일불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_N3,n-3계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_N6,n-6계 지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_NA,나트륨 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_NIAC,나이아신 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_PHOS,인 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_PRG,임신 및 수유여부(가임기여성),numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_PROT,단백질 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_PUFA,다가불포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_RETIN,레티놀 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_SFA,포화지방산 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_SUGAR,당 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_TDF,식이섬유 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_VA_RAE,비타민A(레티놀 활성 당량) 섭취량(μgRAE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_VITC,비타민C 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_VITD,비타민D 섭취량(μg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_VITE,비타민E 섭취량(mg α-TE),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_WATER,수분 섭취량(g),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_WAT_C,물 섭취량(컵),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,N_ZN,아연 섭취량(mg),numeric,read_as_sas7bdat,variable_and_label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,O_BR_N_L,하악 고정성가공의치 필요단위 수,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,O_BR_N_U,상악 고정성가공의치 필요단위 수,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,TLS_B1,식이보충제를 통한 조사 1일 전 티아민 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,TLS_B2,식이보충제를 통한 조사 1일 전 리보플라빈 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,TLS_CA,식이보충제를 통한 조사 1일 전 칼슘 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,TLS_FE,식이보충제를 통한 조사 1일 전 철 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,TLS_NIAC,식이보충제를 통한 조사 1일 전 나이아신 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,TLS_PHOS,식이보충제를 통한 조사 1일 전 인 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,TLS_VA,식이보충제를 통한 조사 1일 전 비타민A 섭취량(μg RAE),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,TLS_VITC,식이보충제를 통한 조사 1일 전 비타민C 섭취량(mg),numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,T_Q_VN_1,6개월 이상 이명 지속여부,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,T_Q_VN_2,이명 주관적 수준,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_SUP_KD3,만12개월 이전 유산균영양제/정장제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_SUP_KD4,만12개월 이전 초유영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_SUP_KD7,만12개월 이전 기타 영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_SUP_YN,만12개월 이전 영양제 복용 여부,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,Y_WN_ST,이유보충식 시작시기(개월),numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,town_t,동읍면,numeric,read_as_sas7bdat,variable
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_oent,"구강검진,영양 가중치",numeric,read_as_sas7bdat,label
+nutrition,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,label

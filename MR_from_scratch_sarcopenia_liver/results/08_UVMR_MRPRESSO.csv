@@ -1,0 +1,37 @@
+analysis_set,presso_global_p,presso_n_outliers,presso_status,exposure_id_config,exposure_name_config,exposure_group_config,outcome_id_config,outcome_name_config,outcome_group_config,outcome_priority,outcome_type_config,sample_overlap_flag
+harmonised_QC,0.769,0,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ieu-b-4953,Hepatocellular carcinoma,cancer_exploratory,exploratory,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.794,0,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ieu-b-4953,Hepatocellular carcinoma,cancer_exploratory,exploratory,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.986,0,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,Liver and intrahepatic bile duct cancer,cancer_exploratory,exploratory,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.991,0,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,Liver and intrahepatic bile duct cancer,cancer_exploratory,exploratory,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.001,359,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,bbj-a-105,Liver cirrhosis,fibrosis_cirrhosis_secondary,secondary,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.003,359,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,bbj-a-105,Liver cirrhosis,fibrosis_cirrhosis_secondary,secondary,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.003,640,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ebi-a-GCST90018908,Liver fibrosis,fibrosis_cirrhosis_secondary,secondary,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.001,640,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ebi-a-GCST90018908,Liver fibrosis,fibrosis_cirrhosis_secondary,secondary,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.239,0,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ukb-e-30620_CSA,Alanine aminotransferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+steiger_filtered,0.252,0,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ukb-e-30620_CSA,Alanine aminotransferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+harmonised_QC,0.36,0,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ukb-e-30610_CSA,Alkaline phosphatase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+steiger_filtered,0.373,0,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ukb-e-30610_CSA,Alkaline phosphatase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+harmonised_QC,0.021,176,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ukb-e-30650_CSA,Aspartate aminotransferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+steiger_filtered,0.012,176,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ukb-e-30650_CSA,Aspartate aminotransferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+harmonised_QC,0.034,176,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ukb-e-30730_CSA,Gamma-glutamyl transferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+steiger_filtered,0.029,176,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ukb-e-30730_CSA,Gamma-glutamyl transferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+harmonised_QC,0.035,506,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ebi-a-GCST90091033,NAFLD,steatosis_primary,primary,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.038,506,success,ebi-a-GCST90000025,Appendicular lean mass,muscle_mass,ebi-a-GCST90091033,NAFLD,steatosis_primary,primary,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.338,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ieu-b-4953,Hepatocellular carcinoma,cancer_exploratory,exploratory,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.351,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ieu-b-4953,Hepatocellular carcinoma,cancer_exploratory,exploratory,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.896,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,Liver and intrahepatic bile duct cancer,cancer_exploratory,exploratory,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.912,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,Liver and intrahepatic bile duct cancer,cancer_exploratory,exploratory,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.166,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,bbj-a-105,Liver cirrhosis,fibrosis_cirrhosis_secondary,secondary,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.158,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,bbj-a-105,Liver cirrhosis,fibrosis_cirrhosis_secondary,secondary,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.146,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ebi-a-GCST90018908,Liver fibrosis,fibrosis_cirrhosis_secondary,secondary,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.134,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ebi-a-GCST90018908,Liver fibrosis,fibrosis_cirrhosis_secondary,secondary,binary,possible_UKB | prefer_non_UKB
+harmonised_QC,0.129,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ukb-e-30620_CSA,Alanine aminotransferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+steiger_filtered,0.149,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ukb-e-30620_CSA,Alanine aminotransferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+harmonised_QC,0.734,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ukb-e-30610_CSA,Alkaline phosphatase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+steiger_filtered,0.732,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ukb-e-30610_CSA,Alkaline phosphatase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+harmonised_QC,0.104,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ukb-e-30650_CSA,Aspartate aminotransferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+steiger_filtered,0.131,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ukb-e-30650_CSA,Aspartate aminotransferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+harmonised_QC,0.224,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ukb-e-30730_CSA,Gamma-glutamyl transferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+steiger_filtered,0.223,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ukb-e-30730_CSA,Gamma-glutamyl transferase,liver_enzyme_primary,primary,continuous,possible_UKB | possible_UKB
+harmonised_QC,0.043,11,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ebi-a-GCST90091033,NAFLD,steatosis_primary,primary,binary,possible_UKB | prefer_non_UKB
+steiger_filtered,0.051,0,success,ebi-a-GCST90007526,Grip strength,muscle_strength,ebi-a-GCST90091033,NAFLD,steatosis_primary,primary,binary,possible_UKB | prefer_non_UKB

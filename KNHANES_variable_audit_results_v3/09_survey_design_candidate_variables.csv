@@ -1,0 +1,121 @@
+category,file_name,extension,file,variable,label,class,read_status,matched_text
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,kstrata,분산추정층,numeric,read_as_sas7bdat,variable
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,psu,조사구번호,character,read_as_sas7bdat,variable
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_hs,가구가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_itvex,"설문,검진 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_ntr,영양 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_pfnt,"폐기능,영양 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_pft,폐기능 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_pftr,"폐기능,갑상선·비타민D 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_pftrnt,"폐기능,갑상선·비타민D,영양 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_tot,"설문,검진,영양 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_tr,갑상선·비타민D 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn14_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,wt_trnt,"갑상선·비타민D,영양 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,kstrata,분산추정 층,numeric,read_as_sas7bdat,variable
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,psu,,character,read_as_sas7bdat,variable
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_hs,가구조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_itvex,"설문,검진조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_pft,폐기능검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_pftr,"폐기능,갑상선검사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_pftrnt,"폐기능,갑상선,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_tot,"설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_tr,갑상선검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn15_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,wt_trnt,"갑상선,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,kstrata,분산추정 층,numeric,read_as_sas7bdat,variable
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,psu,조사구번호,character,read_as_sas7bdat,variable
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_hm,중금속검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_hmnt,"중금속,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_hs,가구조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_itvex,"설문,검진조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_nn,NNAL검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_nnnt,"NNAL,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pfhm,"폐기능,중금속조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pfhmnt,"폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pft,폐기능조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pfvt,"폐기능,비타민조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_pfvtnt,"폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_tot,"설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_vt,비타민검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn16_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,wt_vtnt,"비타민,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,kstrata,분산추정 층,numeric,read_as_sas7bdat,variable
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,psu,조사구번호,character,read_as_sas7bdat,variable
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1,안검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1hm,"안검사,중금속조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1hmnt,"안검사,중금속,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1nt,"안검사,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1pf,"안검사,폐기능조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ex1pfnt,"안검사,폐기능,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_hm,중금속검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_hmnt,"중금속,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_hs,가구조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_itvex,"건강설문,검진조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_nn,NNAL검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_nnnt,"NNAL,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pfhm,"폐기능,중금속조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pfhmnt,"폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pft,폐기능조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pfvt,"폐기능,비타민조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_pfvtnt,"폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_tot1,"안검사,폐기능,중금속조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_tot1nt,"안검사,폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_vt,비타민검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn17_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,wt_vtnt,"비타민,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,kstrata,분산추정 층,numeric,read_as_sas7bdat,variable
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,psu,조사구번호,character,read_as_sas7bdat,variable
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_hs,가구조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_itvex,"설문,검진조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_nn,NNAL검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_nnnt,"NNAL,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_pft,폐기능조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_pfvt,"폐기능,비타민조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_pfvtnt,"폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_vt,비타민검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn18_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,wt_vtnt,"비타민,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,kstrata,분산추정 층,numeric,read_as_sas7bdat,variable
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,psu,조사구번호,character,read_as_sas7bdat,variable
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_ex1,이비인후검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_ex1nt,"이비인후,영양검사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_hs,가구조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_ige,알레르겐검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_igent,알레르겐검사 & 영양조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_itvex,"건강설문,검진조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_oe,구강검진검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_oent,"구강검진,영양검사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_pfnt,"폐기능,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_pft,폐기능조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn19_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,kstrata,분산추정 층,numeric,read_as_sas7bdat,variable
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,psu,조사구번호,character,read_as_sas7bdat,variable
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_hs,가구조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_itvex,"건강설문,검진조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_oe,구강검진검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_oent,"구강검진,영양 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn20_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,HE_wt_pct,소아청소년 체중 백분위수(1-18세),numeric,read_as_sas7bdat,variable
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,kstrata,분산추정 층,numeric,read_as_sas7bdat,variable
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,psu,조사구번호,character,read_as_sas7bdat,variable
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_hs,가구조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_itvex,"건강설문,검진조사 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_ntr,영양조사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_oe,구강검진검사 가중치,numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_oent,"구강검진,영양 가중치",numeric,read_as_sas7bdat,variable_and_label
+survey_design,hn21_all.sas7bdat,sas7bdat,C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,wt_tot,"건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat,variable_and_label

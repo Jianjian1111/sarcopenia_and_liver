@@ -1,0 +1,19 @@
+n_total,n_steiger_true,n_steiger_false,n_steiger_na,exposure_name_config,outcome_name_config,exposure_id_config,outcome_id_config
+501,501,0,0,Appendicular lean mass,Hepatocellular carcinoma,ebi-a-GCST90000025,ieu-b-4953
+566,0,0,566,Appendicular lean mass,Liver and intrahepatic bile duct cancer,ebi-a-GCST90000025,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC
+359,0,0,359,Appendicular lean mass,Liver cirrhosis,ebi-a-GCST90000025,bbj-a-105
+640,640,0,0,Appendicular lean mass,Liver fibrosis,ebi-a-GCST90000025,ebi-a-GCST90018908
+176,0,0,176,Appendicular lean mass,Alanine aminotransferase,ebi-a-GCST90000025,ukb-e-30620_CSA
+176,0,0,176,Appendicular lean mass,Alkaline phosphatase,ebi-a-GCST90000025,ukb-e-30610_CSA
+176,0,0,176,Appendicular lean mass,Aspartate aminotransferase,ebi-a-GCST90000025,ukb-e-30650_CSA
+176,0,0,176,Appendicular lean mass,Gamma-glutamyl transferase,ebi-a-GCST90000025,ukb-e-30730_CSA
+506,506,0,0,Appendicular lean mass,NAFLD,ebi-a-GCST90000025,ebi-a-GCST90091033
+13,13,0,0,Grip strength,Hepatocellular carcinoma,ebi-a-GCST90007526,ieu-b-4953
+15,0,0,15,Grip strength,Liver and intrahepatic bile duct cancer,ebi-a-GCST90007526,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC
+5,0,0,5,Grip strength,Liver cirrhosis,ebi-a-GCST90007526,bbj-a-105
+16,16,0,0,Grip strength,Liver fibrosis,ebi-a-GCST90007526,ebi-a-GCST90018908
+5,0,0,5,Grip strength,Alanine aminotransferase,ebi-a-GCST90007526,ukb-e-30620_CSA
+5,0,0,5,Grip strength,Alkaline phosphatase,ebi-a-GCST90007526,ukb-e-30610_CSA
+5,0,0,5,Grip strength,Aspartate aminotransferase,ebi-a-GCST90007526,ukb-e-30650_CSA
+5,0,0,5,Grip strength,Gamma-glutamyl transferase,ebi-a-GCST90007526,ukb-e-30730_CSA
+11,11,0,0,Grip strength,NAFLD,ebi-a-GCST90007526,ebi-a-GCST90091033

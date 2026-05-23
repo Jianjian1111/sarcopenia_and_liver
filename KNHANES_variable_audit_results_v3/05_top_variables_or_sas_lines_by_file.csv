@@ -1,0 +1,653 @@
+file,file_name,extension,variable,variable_lower,label,label_lower,class,read_status
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,id,id,개인아이디,개인아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,ID_fam,id_fam,가구 아이디,가구 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,region,region,시도,시도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,town_t,town_t,동읍면,동읍면,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,apt_t,apt_t,주택유형,주택유형,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,psu,psu,조사구번호,조사구번호,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,age_month,age_month,월령,월령,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,incm,incm,소득4분위수(개인),소득4분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,ho_incm,ho_incm,소득4분위수(가구),소득4분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,incm5,incm5,소득5분위수(개인),소득5분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,ho_incm5,ho_incm5,소득5분위수(가구),소득5분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,edu,edu,교육수준 재분류 코드,교육수준 재분류 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,occp,occp,직업재분류 및 실업/비경제활동인구상태 코드,직업재분류 및 실업/비경제활동인구상태 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_hs,wt_hs,가구가중치,가구가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_itvex,wt_itvex,"설문,검진 가중치","설문,검진 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_pft,wt_pft,폐기능 가중치,폐기능 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_tr,wt_tr,갑상선·비타민D 가중치,갑상선·비타민d 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_ntr,wt_ntr,영양 가중치,영양 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_tot,wt_tot,"설문,검진,영양 가중치","설문,검진,영양 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_pftr,wt_pftr,"폐기능,갑상선·비타민D 가중치","폐기능,갑상선·비타민d 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_pfnt,wt_pfnt,"폐기능,영양 가중치","폐기능,영양 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_trnt,wt_trnt,"갑상선·비타민D,영양 가중치","갑상선·비타민d,영양 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,wt_pftrnt,wt_pftrnt,"폐기능,갑상선·비타민D,영양 가중치","폐기능,갑상선·비타민d,영양 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,kstrata,kstrata,분산추정층,분산추정층,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,cfam,cfam,가구원수,가구원수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,genertn,genertn,가구 세대구성코드,가구 세대구성코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,allownc,allownc,기초생활수급 여부,기초생활수급 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,house,house,주택소유여부,주택소유여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,live_t,live_t,주택형태,주택형태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,ainc_unit1,ainc_unit1,가구총소득(개방형) : 소득단위,가구총소득(개방형) : 소득단위,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,ainc_1,ainc_1,가구총소득(개방형):소득액,가구총소득(개방형):소득액,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,ainc,ainc,월평균 가구총소득,월평균 가구총소득,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,marri_1,marri_1,결혼여부,결혼여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,marri_2,marri_2,결혼상태,결혼상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,fam_rela,fam_rela,가구주와의 관계,가구주와의 관계,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,tins,tins,건강보험종류,건강보험종류,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,npins,npins,민간의료보험가입여부,민간의료보험가입여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,id_f,id_f,아버지 아이디,아버지 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,id_m,id_m,어머니 아이디,어머니 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,D_1_1,d_1_1,주관적 건강상태,주관적 건강상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,D_2_1,d_2_1,최근2주간 몸이 불편했던 경험 유무,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,D_2_wk,d_2_wk,최근2주간 불편감일수,최근2주간 불편감일수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI1_dg,di1_dg,고혈압 의사진단여부,고혈압 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI1_ag,di1_ag,고혈압 진단시기,고혈압 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI1_pr,di1_pr,고혈압 현재 유병 여부,고혈압 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI1_pt,di1_pt,고혈압 치료,고혈압 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI1_2,di1_2,혈압조절제 복용,혈압조절제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI2_dg,di2_dg,이상지질혈증 의사진단여부,이상지질혈증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI2_ag,di2_ag,이상지혈증 진단시기,이상지혈증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI2_pr,di2_pr,이상지질혈증 현재 유병 여부,이상지질혈증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI2_pt,di2_pt,이상지질혈증 치료,이상지질혈증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI2_2,di2_2,이상지질혈증제 복용,이상지질혈증제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI3_dg,di3_dg,뇌졸중 의사진단여부,뇌졸중 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI3_ag,di3_ag,뇌졸중 진단시기,뇌졸중 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI3_pr,di3_pr,뇌졸중 현재 유병 여부,뇌졸중 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI3_pt,di3_pt,뇌졸중 치료,뇌졸중 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI3_2,di3_2,뇌졸중 후유증,뇌졸중 후유증,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI4_dg,di4_dg,"심근경색증, 협심증 의사진단여부","심근경색증, 협심증 의사진단여부",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI4_pr,di4_pr,"심근경색증, 협심증 현재 유병 여부","심근경색증, 협심증 현재 유병 여부",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI4_pt,di4_pt,"심근경색증, 협심증 치료","심근경색증, 협심증 치료",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI5_dg,di5_dg,심근경색 의사진단여부,심근경색 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI5_ag,di5_ag,심근경색증 진단시기,심근경색증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI5_pr,di5_pr,심근경색 현재 유병 여부,심근경색 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI5_pt,di5_pt,심근경색 치료,심근경색 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI6_dg,di6_dg,협심증 의사진단여부,협심증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI6_ag,di6_ag,협심증 진단시기,협심증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI6_pr,di6_pr,협심증 현재 유병 여부,협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DI6_pt,di6_pt,협심증 치료,협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DM1_dg,dm1_dg,관절염 의사진단여부,관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DM1_pr,dm1_pr,관절염 현재 유병 여부,관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DM1_pt,dm1_pt,관절염 치료,관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DM2_dg,dm2_dg,골관절염 의사진단여부,골관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DM2_ag,dm2_ag,골관절염 진단시기,골관절염 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DM2_pr,dm2_pr,골관절염 현재 유병 여부,골관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DM2_pt,dm2_pt,골관절염 치료,골관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN14_ALL(SAS)/hn14_all.sas7bdat,hn14_all.sas7bdat,sas7bdat,DM3_dg,dm3_dg,류마티스성 관절염 의사진단여부,류마티스성 관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,id,id,개인아이디,개인아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,ID_fam,id_fam,,,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,region,region,시도,시도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,town_t,town_t,동읍면,동읍면,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,apt_t,apt_t,주택유형,주택유형,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,psu,psu,,,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,age_month,age_month,월령,월령,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,incm,incm,소득4분위수(개인),소득4분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,ho_incm,ho_incm,소득4분위수(가구),소득4분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,incm5,incm5,소득5분위수(개인),소득5분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,ho_incm5,ho_incm5,소득5분위수(가구),소득5분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,edu,edu,교육수준 재분류 코드,교육수준 재분류 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,occp,occp,직업재분류 및 실업/비경제활동인구상태 코드,직업재분류 및 실업/비경제활동인구상태 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_hs,wt_hs,가구조사 가중치,가구조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_itvex,wt_itvex,"설문,검진조사 가중치","설문,검진조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_pft,wt_pft,폐기능검사 가중치,폐기능검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_tr,wt_tr,갑상선검사 가중치,갑상선검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_ntr,wt_ntr,영양조사 가중치,영양조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_tot,wt_tot,"설문,검진,영양조사 가중치","설문,검진,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_pftr,wt_pftr,"폐기능,갑상선검사 가중치","폐기능,갑상선검사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_pfnt,wt_pfnt,"폐기능,영양조사 가중치","폐기능,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_trnt,wt_trnt,"갑상선,영양조사 가중치","갑상선,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,wt_pftrnt,wt_pftrnt,"폐기능,갑상선,영양조사 가중치","폐기능,갑상선,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,kstrata,kstrata,분산추정 층,분산추정 층,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,cfam,cfam,가구원수,가구원수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,genertn,genertn,가구 세대구성코드,가구 세대구성코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,allownc,allownc,기초생활수급 여부,기초생활수급 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,house,house,주택소유여부,주택소유여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,live_t,live_t,주택형태,주택형태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,ainc_unit1,ainc_unit1,가구총소득(개방형) : 소득단위,가구총소득(개방형) : 소득단위,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,ainc_1,ainc_1,가구총소득(개방형):소득액,가구총소득(개방형):소득액,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,ainc,ainc,월평균 가구총소득,월평균 가구총소득,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,marri_1,marri_1,결혼여부,결혼여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,marri_2,marri_2,결혼상태,결혼상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,fam_rela,fam_rela,가구주와의 관계,가구주와의 관계,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,tins,tins,건강보험종류,건강보험종류,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,npins,npins,민간의료보험가입여부,민간의료보험가입여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,id_f,id_f,아버지ID,아버지id,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,id_m,id_m,어머니ID,어머니id,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,D_1_1,d_1_1,주관적 건강상태,주관적 건강상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,D_2_1,d_2_1,최근2주간 몸이 불편했던 경험 유무,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,D_2_wk,d_2_wk,최근2주간 불편감일수,최근2주간 불편감일수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI1_dg,di1_dg,고혈압 의사진단여부,고혈압 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI1_ag,di1_ag,고혈압 진단시기,고혈압 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI1_pr,di1_pr,고혈압 현재 유병 여부,고혈압 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI1_pt,di1_pt,고혈압 치료,고혈압 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI1_2,di1_2,혈압조절제 복용,혈압조절제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI2_dg,di2_dg,이상지혈증 의사진단여부,이상지혈증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI2_ag,di2_ag,이상지혈증 진단시기,이상지혈증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI2_pr,di2_pr,이상지혈증 현재 유병 여부,이상지혈증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI2_pt,di2_pt,이상지혈증 치료,이상지혈증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI2_2,di2_2,이상지혈증제 복용,이상지혈증제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI3_dg,di3_dg,뇌졸중 의사진단여부,뇌졸중 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI3_ag,di3_ag,뇌졸중 진단시기,뇌졸중 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI3_pr,di3_pr,뇌졸중 현재 유병 여부,뇌졸중 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI3_pt,di3_pt,뇌졸중 치료,뇌졸중 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI3_2,di3_2,뇌졸중 후유증,뇌졸중 후유증,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI4_dg,di4_dg,"심근경색증, 협심증 의사진단여부","심근경색증, 협심증 의사진단여부",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI4_pr,di4_pr,"심근경색증, 협심증 현재 유병 여부","심근경색증, 협심증 현재 유병 여부",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI4_pt,di4_pt,"심근경색증, 협심증 치료","심근경색증, 협심증 치료",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI5_dg,di5_dg,심근경색 의사진단여부,심근경색 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI5_ag,di5_ag,심근경색증 진단시기,심근경색증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI5_pr,di5_pr,심근경색 현재 유병 여부,심근경색 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI5_pt,di5_pt,심근경색 치료,심근경색 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI6_dg,di6_dg,협심증 의사진단여부,협심증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI6_ag,di6_ag,협심증 진단시기,협심증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI6_pr,di6_pr,협심증 현재 유병 여부,협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DI6_pt,di6_pt,협심증 치료,협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DM1_dg,dm1_dg,관절염 의사진단여부,관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DM1_pr,dm1_pr,관절염 현재 유병 여부,관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DM1_pt,dm1_pt,관절염 치료,관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DM2_dg,dm2_dg,골관절염 의사진단여부,골관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DM2_ag,dm2_ag,골관절염 진단시기,골관절염 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DM2_pr,dm2_pr,골관절염 현재 유병 여부,골관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DM2_pt,dm2_pt,골관절염 치료,골관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN15_ALL(SAS)/hn15_all.sas7bdat,hn15_all.sas7bdat,sas7bdat,DM3_dg,dm3_dg,류마티스성 관절염 의사진단여부,류마티스성 관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ID,id,개인아이디,개인아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ID_fam,id_fam,가구아이디,가구아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,region,region,시도,시도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,town_t,town_t,"동읍면(1=동,2=읍면)","동읍면(1=동,2=읍면)",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,apt_t,apt_t,"주택유형(1=일반,2=아파트)","주택유형(1=일반,2=아파트)",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,psu,psu,조사구번호,조사구번호,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,age_month,age_month,월령,월령,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,incm,incm,소득4분위수(개인),소득4분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ho_incm,ho_incm,소득4분위수(가구),소득4분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,incm5,incm5,소득5분위수(개인),소득5분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ho_incm5,ho_incm5,소득5분위수(가구),소득5분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,edu,edu,교육수준 재분류 코드,교육수준 재분류 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,occp,occp,직업재분류 및 실업/비경제활동인구상태 코드,직업재분류 및 실업/비경제활동인구상태 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_hs,wt_hs,가구조사 가중치,가구조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_itvex,wt_itvex,"설문,검진조사 가중치","설문,검진조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_pft,wt_pft,폐기능조사 가중치,폐기능조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_hm,wt_hm,중금속검사 가중치,중금속검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_vt,wt_vt,비타민검사 가중치,비타민검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_nn,wt_nn,NNAL검사 가중치,nnal검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_ntr,wt_ntr,영양조사 가중치,영양조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_tot,wt_tot,"설문,검진,영양조사 가중치","설문,검진,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_pfhm,wt_pfhm,"폐기능,중금속조사 가중치","폐기능,중금속조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_pfvt,wt_pfvt,"폐기능,비타민조사 가중치","폐기능,비타민조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_pfnt,wt_pfnt,"폐기능,영양조사 가중치","폐기능,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_hmnt,wt_hmnt,"중금속,영양조사 가중치","중금속,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_vtnt,wt_vtnt,"비타민,영양조사 가중치","비타민,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_nnnt,wt_nnnt,"NNAL,영양조사 가중치","nnal,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_pfhmnt,wt_pfhmnt,"폐기능,중금속,영양조사 가중치","폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,wt_pfvtnt,wt_pfvtnt,"폐기능,비타민,영양조사 가중치","폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,kstrata,kstrata,분산추정 층,분산추정 층,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,cfam,cfam,가구원수,가구원수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,genertn,genertn,가구세대구성코드,가구세대구성코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,allownc,allownc,기초생활수급 여부,기초생활수급 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,house,house,주택소유여부,주택소유여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,live_t,live_t,주택형태,주택형태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ainc_unit1,ainc_unit1,가구총소득(개방형) : 소득단위,가구총소득(개방형) : 소득단위,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ainc_1,ainc_1,가구총소득(개방형) : 소득액,가구총소득(개방형) : 소득액,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ainc,ainc,월평균 가구총소득,월평균 가구총소득,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,marri_1,marri_1,결혼여부,결혼여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,marri_2,marri_2,결혼상태,결혼상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,fam_rela,fam_rela,가구주와의 관계,가구주와의 관계,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,tins,tins,건강보험종류,건강보험종류,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,npins,npins,민간의료보험가입여부,민간의료보험가입여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ID_F,id_f,아버지 아이디,아버지 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,ID_M,id_m,어머니 아이디,어머니 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,D_1_1,d_1_1,주관적 건강상태,주관적 건강상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,D_2_1,d_2_1,최근2주간 몸이 불편했던 경험 유무,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,D_2_wk,d_2_wk,최근2주간 불편감일수,최근2주간 불편감일수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI1_dg,di1_dg,고혈압 의사진단여부,고혈압 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI1_ag,di1_ag,고혈압 진단시기,고혈압 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI1_pr,di1_pr,고혈압 현재 유병 여부,고혈압 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI1_pt,di1_pt,고혈압 치료,고혈압 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI1_2,di1_2,혈압조절제 복용,혈압조절제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI2_dg,di2_dg,이상지질혈증 의사진단여부,이상지질혈증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI2_ag,di2_ag,이상지질혈증 진단시기,이상지질혈증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI2_pr,di2_pr,이상지질혈증 현재 유병 여부,이상지질혈증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI2_pt,di2_pt,이상지질혈증 치료,이상지질혈증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI2_2,di2_2,이상지질혈증 약복용,이상지질혈증 약복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI3_dg,di3_dg,뇌졸중 의사진단여부,뇌졸중 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI3_ag,di3_ag,뇌졸중 진단시기,뇌졸중 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI3_pr,di3_pr,뇌졸중 현재 유병 여부,뇌졸중 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI3_pt,di3_pt,뇌졸중 치료,뇌졸중 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI3_2,di3_2,뇌졸중 후유증,뇌졸중 후유증,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI4_dg,di4_dg,"심근경색증, 협심증 의사진단여부","심근경색증, 협심증 의사진단여부",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI4_pr,di4_pr,"심근경색증, 협심증 현재 유병 여부","심근경색증, 협심증 현재 유병 여부",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI4_pt,di4_pt,"심근경색증, 협심증 치료","심근경색증, 협심증 치료",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI5_dg,di5_dg,심근경색 의사진단여부,심근경색 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI5_ag,di5_ag,심근경색 진단시기,심근경색 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI5_pr,di5_pr,심근경색 현재 유병 여부,심근경색 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI5_pt,di5_pt,심근경색 치료,심근경색 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI6_dg,di6_dg,협심증 의사진단여부,협심증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI6_ag,di6_ag,협심증 진단시기,협심증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI6_pr,di6_pr,협심증 현재 유병 여부,협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DI6_pt,di6_pt,협심증 치료,협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DM1_dg,dm1_dg,관절염 의사진단여부,관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_ALL(SAS)/hn16_all.sas7bdat,hn16_all.sas7bdat,sas7bdat,DM1_pr,dm1_pr,관절염 현재 유병 여부,관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,ID,id,개인 아이디,개인 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,day,day,착용일,착용일,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,PAXDAY,paxday,착용 요일,착용 요일,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,PAXN,paxn,개인 아이디별 측정 순서,개인 아이디별 측정 순서,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,PAXHOUR,paxhour,측정 시간(시),측정 시간(시),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,PAXMINUT,paxminut,측정 시간(분),측정 시간(분),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,PAXINTEN,paxinten,측정 신체활동 강도,측정 신체활동 강도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN16_PAM/hn16_pam.sas7bdat,hn16_pam.sas7bdat,sas7bdat,PAXSTEP,paxstep,측정 걸음 수,측정 걸음 수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ID,id,개인아이디,개인아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ID_fam,id_fam,가구아이디,가구아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,region,region,시도,시도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,town_t,town_t,"동읍면(1=동,2=읍면)","동읍면(1=동,2=읍면)",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,apt_t,apt_t,"주택유형(1=일반,2=아파트)","주택유형(1=일반,2=아파트)",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,psu,psu,조사구번호,조사구번호,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,age_month,age_month,월령,월령,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,incm,incm,소득4분위수(개인),소득4분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ho_incm,ho_incm,소득4분위수(가구),소득4분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,incm5,incm5,소득5분위수(개인),소득5분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ho_incm5,ho_incm5,소득5분위수(가구),소득5분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,edu,edu,교육수준 재분류 코드,교육수준 재분류 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,occp,occp,직업재분류 및 실업/비경제활동인구상태 코드,직업재분류 및 실업/비경제활동인구상태 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_hs,wt_hs,가구조사 가중치,가구조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_itvex,wt_itvex,"건강설문,검진조사 가중치","건강설문,검진조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_pft,wt_pft,폐기능조사 가중치,폐기능조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_hm,wt_hm,중금속검사 가중치,중금속검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_vt,wt_vt,비타민검사 가중치,비타민검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_nn,wt_nn,NNAL검사 가중치,nnal검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_ex1,wt_ex1,안검사 가중치,안검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_ntr,wt_ntr,영양조사 가중치,영양조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_tot,wt_tot,"건강설문,검진,영양조사 가중치","건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_pfhm,wt_pfhm,"폐기능,중금속조사 가중치","폐기능,중금속조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_pfvt,wt_pfvt,"폐기능,비타민조사 가중치","폐기능,비타민조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_pfnt,wt_pfnt,"폐기능,영양조사 가중치","폐기능,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_hmnt,wt_hmnt,"중금속,영양조사 가중치","중금속,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_vtnt,wt_vtnt,"비타민,영양조사 가중치","비타민,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_nnnt,wt_nnnt,"NNAL,영양조사 가중치","nnal,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_pfhmnt,wt_pfhmnt,"폐기능,중금속,영양조사 가중치","폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_pfvtnt,wt_pfvtnt,"폐기능,비타민,영양조사 가중치","폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_ex1nt,wt_ex1nt,"안검사,영양조사 가중치","안검사,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_ex1hm,wt_ex1hm,"안검사,중금속조사 가중치","안검사,중금속조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_ex1pf,wt_ex1pf,"안검사,폐기능조사 가중치","안검사,폐기능조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_tot1,wt_tot1,"안검사,폐기능,중금속조사 가중치","안검사,폐기능,중금속조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_ex1pfnt,wt_ex1pfnt,"안검사,폐기능,영양조사 가중치","안검사,폐기능,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_ex1hmnt,wt_ex1hmnt,"안검사,중금속,영양조사 가중치","안검사,중금속,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,wt_tot1nt,wt_tot1nt,"안검사,폐기능,중금속,영양조사 가중치","안검사,폐기능,중금속,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,kstrata,kstrata,분산추정 층,분산추정 층,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,cfam,cfam,가구원수,가구원수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,genertn,genertn,가구세대구성코드,가구세대구성코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,allownc,allownc,기초생활수급 여부,기초생활수급 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,house,house,주택소유여부,주택소유여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,live_t,live_t,주택형태,주택형태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ainc_unit1,ainc_unit1,가구총소득(개방형) : 소득단위,가구총소득(개방형) : 소득단위,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ainc_1,ainc_1,가구총소득(개방형) : 소득액,가구총소득(개방형) : 소득액,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ainc,ainc,월평균 가구총소득,월평균 가구총소득,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,marri_1,marri_1,결혼여부,결혼여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,marri_2,marri_2,결혼상태,결혼상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,fam_rela,fam_rela,가구주와의 관계,가구주와의 관계,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,tins,tins,건강보험종류,건강보험종류,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,npins,npins,민간의료보험가입여부,민간의료보험가입여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ID_F,id_f,아버지 아이디,아버지 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,ID_M,id_m,어머니 아이디,어머니 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,D_1_1,d_1_1,주관적 건강상태,주관적 건강상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,D_2_1,d_2_1,최근2주간 몸이 불편했던 경험 유무,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,D_2_wk,d_2_wk,최근2주간 불편감일수,최근2주간 불편감일수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI1_dg,di1_dg,고혈압 의사진단여부,고혈압 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI1_ag,di1_ag,고혈압 진단시기,고혈압 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI1_pr,di1_pr,고혈압 현재 유병 여부,고혈압 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI1_pt,di1_pt,고혈압 치료,고혈압 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI1_2,di1_2,혈압조절제 복용,혈압조절제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI2_dg,di2_dg,이상지질혈증 의사진단여부,이상지질혈증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI2_ag,di2_ag,이상지질혈증 진단시기,이상지질혈증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI2_pr,di2_pr,이상지질혈증 현재 유병 여부,이상지질혈증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI2_pt,di2_pt,이상지질혈증 치료,이상지질혈증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI2_2,di2_2,이상지질혈증제 복용,이상지질혈증제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI3_dg,di3_dg,뇌졸중 의사진단여부,뇌졸중 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI3_ag,di3_ag,뇌졸중 진단시기,뇌졸중 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI3_pr,di3_pr,뇌졸중 현재 유병 여부,뇌졸중 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI3_pt,di3_pt,뇌졸중 치료,뇌졸중 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI3_2,di3_2,뇌졸중 후유증,뇌졸중 후유증,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI4_dg,di4_dg,"심근경색증, 협심증 의사진단여부","심근경색증, 협심증 의사진단여부",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI4_pr,di4_pr,"심근경색증, 협심증 현재 유병 여부","심근경색증, 협심증 현재 유병 여부",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI4_pt,di4_pt,"심근경색증, 협심증 치료","심근경색증, 협심증 치료",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI5_dg,di5_dg,심근경색 의사진단여부,심근경색 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN17_ALL(SAS)/hn17_all.sas7bdat,hn17_all.sas7bdat,sas7bdat,DI5_ag,di5_ag,심근경색 진단시기,심근경색 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ID,id,개인아이디,개인아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ID_fam,id_fam,가구 아이디,가구 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,region,region,시도,시도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,town_t,town_t,"동읍면(1=동,2=읍면)","동읍면(1=동,2=읍면)",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,apt_t,apt_t,"주택유형(1=일반,2=아파트)","주택유형(1=일반,2=아파트)",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,psu,psu,조사구번호,조사구번호,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,age_month,age_month,월령(만1~6세),월령(만1~6세),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,incm,incm,소득4분위수(개인),소득4분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ho_incm,ho_incm,소득4분위수(가구),소득4분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,incm5,incm5,소득5분위수(개인),소득5분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ho_incm5,ho_incm5,소득5분위수(가구),소득5분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,edu,edu,교육수준 재분류 코드,교육수준 재분류 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,occp,occp,직업재분류 및 실업/비경제활동인구상태 코드,직업재분류 및 실업/비경제활동인구상태 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_hs,wt_hs,가구조사 가중치,가구조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_itvex,wt_itvex,"설문,검진조사 가중치","설문,검진조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_pft,wt_pft,폐기능조사 가중치,폐기능조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_vt,wt_vt,비타민검사 가중치,비타민검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_nn,wt_nn,NNAL검사 가중치,nnal검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_ntr,wt_ntr,영양조사 가중치,영양조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_tot,wt_tot,"건강설문,검진,영양조사 가중치","건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_pfvt,wt_pfvt,"폐기능,비타민조사 가중치","폐기능,비타민조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_pfnt,wt_pfnt,"폐기능,영양조사 가중치","폐기능,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_vtnt,wt_vtnt,"비타민,영양조사 가중치","비타민,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_nnnt,wt_nnnt,"NNAL,영양조사 가중치","nnal,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,wt_pfvtnt,wt_pfvtnt,"폐기능,비타민,영양조사 가중치","폐기능,비타민,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,kstrata,kstrata,분산추정 층,분산추정 층,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,cfam,cfam,가구원수,가구원수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,genertn,genertn,가구세대구성코드,가구세대구성코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,allownc,allownc,기초생활수급 여부,기초생활수급 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,house,house,주택소유여부,주택소유여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,live_t,live_t,주택형태,주택형태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ainc_unit1,ainc_unit1,가구총소득(개방형) : 소득단위,가구총소득(개방형) : 소득단위,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ainc_1,ainc_1,가구총소득(개방형) : 소득액,가구총소득(개방형) : 소득액,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ainc,ainc,월평균 가구총소득,월평균 가구총소득,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,marri_1,marri_1,결혼여부,결혼여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,marri_2,marri_2,결혼상태,결혼상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,fam_rela,fam_rela,가구주와의 관계,가구주와의 관계,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,tins,tins,건강보험종류,건강보험종류,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,npins,npins,민간의료보험가입여부,민간의료보험가입여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ID_F,id_f,아버지 아이디,아버지 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,ID_M,id_m,어머니 아이디,어머니 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,D_1_1,d_1_1,주관적 건강상태,주관적 건강상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,D_2_1,d_2_1,최근2주간 몸이 불편했던 경험 유무,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,D_2_wk,d_2_wk,최근2주간 불편감일수,최근2주간 불편감일수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI1_dg,di1_dg,고혈압 의사진단여부,고혈압 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI1_ag,di1_ag,고혈압 진단시기,고혈압 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI1_pr,di1_pr,고혈압 현재 유병 여부,고혈압 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI1_pt,di1_pt,고혈압 치료,고혈압 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI1_2,di1_2,혈압조절제 복용,혈압조절제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI2_dg,di2_dg,이상지질혈증 의사진단여부,이상지질혈증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI2_ag,di2_ag,이상지질혈증 진단시기,이상지질혈증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI2_pr,di2_pr,이상지질혈증 현재 유병 여부,이상지질혈증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI2_pt,di2_pt,이상지질혈증 치료,이상지질혈증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI2_2,di2_2,이상지질혈증 약복용,이상지질혈증 약복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI3_dg,di3_dg,뇌졸중 의사진단여부,뇌졸중 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI3_ag,di3_ag,뇌졸중 진단시기,뇌졸중 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI3_pr,di3_pr,뇌졸중 현재 유병 여부,뇌졸중 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI3_pt,di3_pt,뇌졸중 치료,뇌졸중 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI3_2,di3_2,뇌졸중 후유증,뇌졸중 후유증,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI4_dg,di4_dg,심근경색증 또는 협심증 의사진단여부,심근경색증 또는 협심증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI4_pr,di4_pr,심근경색증 또는 협심증 현재 유병 여부,심근경색증 또는 협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI4_pt,di4_pt,심근경색증 또는 협심증 치료,심근경색증 또는 협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI5_dg,di5_dg,심근경색증 의사진단여부,심근경색증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI5_ag,di5_ag,심근경색증 진단시기,심근경색증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI5_pr,di5_pr,심근경색증 현재 유병 여부,심근경색증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI5_pt,di5_pt,심근경색증 치료,심근경색증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI6_dg,di6_dg,협심증 의사진단여부,협심증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI6_ag,di6_ag,협심증 진단시기,협심증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI6_pr,di6_pr,협심증 현재 유병 여부,협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DI6_pt,di6_pt,협심증 치료,협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DM1_dg,dm1_dg,관절염 의사진단여부,관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DM1_pr,dm1_pr,관절염 현재 유병 여부,관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DM1_pt,dm1_pt,관절염 치료,관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DM2_dg,dm2_dg,골관절염 의사진단여부,골관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DM2_ag,dm2_ag,골관절염 진단시기,골관절염 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN18_ALL(SAS)/hn18_all.sas7bdat,hn18_all.sas7bdat,sas7bdat,DM2_pr,dm2_pr,골관절염 현재 유병 여부,골관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ID,id,개인아이디,개인아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ID_fam,id_fam,가구 아이디,가구 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,region,region,시도,시도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,town_t,town_t,동읍면,동읍면,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,apt_t,apt_t,주택유형,주택유형,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,psu,psu,조사구번호,조사구번호,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,age_month,age_month,월령,월령,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,incm,incm,소득4분위수(개인),소득4분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ho_incm,ho_incm,소득4분위수(가구),소득4분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,incm5,incm5,소득5분위수(개인),소득5분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ho_incm5,ho_incm5,소득5분위수(가구),소득5분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,edu,edu,교육수준 재분류 코드,교육수준 재분류 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,occp,occp,직업재분류 및 실업/비경제활동인구상태 코드,직업재분류 및 실업/비경제활동인구상태 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_hs,wt_hs,가구조사 가중치,가구조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_itvex,wt_itvex,"건강설문,검진조사 가중치","건강설문,검진조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_oe,wt_oe,구강검진검사 가중치,구강검진검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_pft,wt_pft,폐기능조사 가중치,폐기능조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_ex1,wt_ex1,이비인후검사 가중치,이비인후검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_ige,wt_ige,알레르겐검사 가중치,알레르겐검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_ntr,wt_ntr,영양조사 가중치,영양조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_tot,wt_tot,"건강설문,검진,영양조사 가중치","건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_oent,wt_oent,"구강검진,영양검사 가중치","구강검진,영양검사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_pfnt,wt_pfnt,"폐기능,영양조사 가중치","폐기능,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_ex1nt,wt_ex1nt,"이비인후,영양검사 가중치","이비인후,영양검사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,wt_igent,wt_igent,알레르겐검사 & 영양조사 가중치,알레르겐검사 & 영양조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,kstrata,kstrata,분산추정 층,분산추정 층,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,cfam,cfam,가구원수,가구원수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,genertn,genertn,가구세대구성코드,가구세대구성코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,allownc,allownc,기초생활수급 여부,기초생활수급 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,house,house,주택소유여부,주택소유여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,live_t,live_t,주택형태,주택형태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ainc_unit1,ainc_unit1,가구총소득(개방형) : 소득단위,가구총소득(개방형) : 소득단위,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ainc_1,ainc_1,가구총소득(개방형) : 소득액,가구총소득(개방형) : 소득액,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ainc,ainc,월평균 가구총소득,월평균 가구총소득,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,marri_1,marri_1,결혼여부,결혼여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,marri_2,marri_2,결혼상태,결혼상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,fam_rela,fam_rela,가구주와의 관계,가구주와의 관계,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,tins,tins,건강보험종류,건강보험종류,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,npins,npins,민간의료보험가입여부,민간의료보험가입여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ID_F,id_f,아버지 아이디,아버지 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,ID_M,id_m,어머니 아이디,어머니 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,D_1_1,d_1_1,주관적 건강인지,주관적 건강인지,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,D_2_1,d_2_1,최근2주간 몸이 불편했던 경험 유무,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,D_2_wk,d_2_wk,최근2주간 불편감일수,최근2주간 불편감일수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI1_dg,di1_dg,고혈압 의사진단여부,고혈압 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI1_ag,di1_ag,고혈압 진단시기,고혈압 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI1_pr,di1_pr,고혈압 현재 유병 여부,고혈압 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI1_pt,di1_pt,고혈압 치료,고혈압 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI1_2,di1_2,혈압조절제 복용,혈압조절제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI2_dg,di2_dg,이상지질혈증 의사진단여부,이상지질혈증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI2_ag,di2_ag,이상지질혈증 진단시기,이상지질혈증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI2_pr,di2_pr,이상지질혈증 현재 유병 여부,이상지질혈증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI2_pt,di2_pt,이상지질혈증 치료,이상지질혈증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI2_2,di2_2,이상지질혈증 약복용,이상지질혈증 약복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI3_dg,di3_dg,뇌졸중 의사진단여부,뇌졸중 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI3_ag,di3_ag,뇌졸중 진단시기,뇌졸중 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI3_pr,di3_pr,뇌졸중 현재 유병 여부,뇌졸중 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI3_pt,di3_pt,뇌졸중 치료,뇌졸중 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI3_2,di3_2,뇌졸중 후유증,뇌졸중 후유증,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI4_dg,di4_dg,심근경색증 또는 협심증 의사진단여부,심근경색증 또는 협심증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI4_pr,di4_pr,심근경색증 또는 협심증 현재 유병 여부,심근경색증 또는 협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI4_pt,di4_pt,심근경색증 또는 협심증 치료,심근경색증 또는 협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI5_dg,di5_dg,심근경색증 의사진단여부,심근경색증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI5_ag,di5_ag,심근경색증 진단시기,심근경색증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI5_pr,di5_pr,심근경색증 현재 유병 여부,심근경색증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI5_pt,di5_pt,심근경색증 치료,심근경색증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI6_dg,di6_dg,협심증 의사진단여부,협심증 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI6_ag,di6_ag,협심증 진단시기,협심증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI6_pr,di6_pr,협심증 현재 유병 여부,협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DI6_pt,di6_pt,협심증 치료,협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DM1_dg,dm1_dg,관절염 의사진단여부,관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DM1_pr,dm1_pr,관절염 현재 유병 여부,관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DM1_pt,dm1_pt,관절염 치료,관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DM2_dg,dm2_dg,골관절염 의사진단여부,골관절염 의사진단여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DM2_ag,dm2_ag,골관절염 진단시기,골관절염 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN19_ALL(SAS)/hn19_all.sas7bdat,hn19_all.sas7bdat,sas7bdat,DM2_pr,dm2_pr,골관절염 현재 유병 여부,골관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ID,id,개인아이디,개인아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ID_fam,id_fam,가구 아이디,가구 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,region,region,시도,시도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,town_t,town_t,동읍면,동읍면,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,apt_t,apt_t,주택유형,주택유형,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,psu,psu,조사구번호,조사구번호,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,age_month,age_month,월령,월령,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,incm,incm,소득4분위수(개인),소득4분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ho_incm,ho_incm,소득4분위수(가구),소득4분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,incm5,incm5,소득5분위수(개인),소득5분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ho_incm5,ho_incm5,소득5분위수(가구),소득5분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,edu,edu,교육수준 재분류 코드,교육수준 재분류 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,occp,occp,직업재분류 및 실업/비경제활동인구상태 코드,직업재분류 및 실업/비경제활동인구상태 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,wt_hs,wt_hs,가구조사 가중치,가구조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,wt_itvex,wt_itvex,"건강설문,검진조사 가중치","건강설문,검진조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,wt_oe,wt_oe,구강검진검사 가중치,구강검진검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,wt_ntr,wt_ntr,영양조사 가중치,영양조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,wt_tot,wt_tot,"건강설문,검진,영양조사 가중치","건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,wt_oent,wt_oent,"구강검진,영양 가중치","구강검진,영양 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,kstrata,kstrata,분산추정 층,분산추정 층,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,cfam,cfam,가구원수,가구원수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,genertn,genertn,가구세대구성코드,가구세대구성코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,allownc,allownc,기초생활수급 여부,기초생활수급 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,house,house,주택소유여부,주택소유여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,live_t,live_t,주택형태,주택형태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ainc_unit1,ainc_unit1,가구총소득(개방형): 소득단위,가구총소득(개방형): 소득단위,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ainc_1,ainc_1,가구총소득(개방형): 소득액,가구총소득(개방형): 소득액,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ainc,ainc,월평균 가구총소득,월평균 가구총소득,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,marri_1,marri_1,결혼여부,결혼여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,marri_2,marri_2,결혼상태,결혼상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,fam_rela,fam_rela,가구주와의 관계,가구주와의 관계,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,tins,tins,건강보험종류,건강보험종류,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,npins,npins,민간의료보험가입여부,민간의료보험가입여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ID_F,id_f,아버지 아이디,아버지 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,ID_M,id_m,어머니 아이디,어머니 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,D_1_1,d_1_1,주관적 건강인지,주관적 건강인지,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,D_2_1,d_2_1,최근2주간 몸이 불편했던 경험 유무,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,D_2_wk,d_2_wk,최근2주간 불편감일수,최근2주간 불편감일수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI1_dg,di1_dg,고혈압 의사진단 여부,고혈압 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI1_ag,di1_ag,고혈압 진단시기,고혈압 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI1_pr,di1_pr,고혈압 현재 유병 여부,고혈압 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI1_pt,di1_pt,고혈압 치료,고혈압 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI1_2,di1_2,혈압조절제 복용,혈압조절제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI2_dg,di2_dg,이상지질혈증 의사진단 여부,이상지질혈증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI2_ag,di2_ag,이상지질혈증 진단시기,이상지질혈증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI2_pr,di2_pr,이상지질혈증 현재 유병 여부,이상지질혈증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI2_pt,di2_pt,이상지질혈증 치료,이상지질혈증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI2_2,di2_2,이상지질혈증 약복용,이상지질혈증 약복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI3_dg,di3_dg,뇌졸중 의사진단 여부,뇌졸중 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI3_ag,di3_ag,뇌졸중 진단시기,뇌졸중 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI3_pr,di3_pr,뇌졸중 현재 유병 여부,뇌졸중 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI3_pt,di3_pt,뇌졸중 치료,뇌졸중 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI3_2,di3_2,뇌졸중 후유증,뇌졸중 후유증,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI4_dg,di4_dg,심근경색증 또는 협심증 의사진단 여부,심근경색증 또는 협심증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI4_pr,di4_pr,심근경색증 또는 협심증 현재 유병 여부,심근경색증 또는 협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI4_pt,di4_pt,심근경색증 또는 협심증 치료,심근경색증 또는 협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI5_dg,di5_dg,심근경색증 의사진단 여부,심근경색증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI5_ag,di5_ag,심근경색증 진단시기,심근경색증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI5_pr,di5_pr,심근경색증 현재 유병 여부,심근경색증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI5_pt,di5_pt,심근경색증 치료,심근경색증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI6_dg,di6_dg,협심증 의사진단 여부,협심증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI6_ag,di6_ag,협심증 진단시기,협심증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI6_pr,di6_pr,협심증 현재 유병 여부,협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DI6_pt,di6_pt,협심증 치료,협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM1_dg,dm1_dg,관절염 의사진단 여부,관절염 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM1_pr,dm1_pr,관절염 현재 유병 여부,관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM1_pt,dm1_pt,관절염 치료,관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM2_dg,dm2_dg,골관절염 의사진단 여부,골관절염 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM2_ag,dm2_ag,골관절염 진단시기,골관절염 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM2_pr,dm2_pr,골관절염 현재 유병 여부,골관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM2_pt,dm2_pt,골관절염 치료,골관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM3_dg,dm3_dg,류마티스성 관절염 의사진단 여부,류마티스성 관절염 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM3_ag,dm3_ag,류마티스성 관절염 진단시기,류마티스성 관절염 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM3_pr,dm3_pr,류마티스성 관절염 현재 유병 여부,류마티스성 관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM3_pt,dm3_pt,류마티스성 관절염 치료,류마티스성 관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN20_ALL(SAS)/hn20_all.sas7bdat,hn20_all.sas7bdat,sas7bdat,DM4_dg,dm4_dg,골다공증 의사진단 여부,골다공증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,mod_d,mod_d,최종 DB 수정일,최종 db 수정일,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ID,id,개인아이디,개인아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ID_fam,id_fam,가구 아이디,가구 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,year,year,조사연도,조사연도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,region,region,시도,시도,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,town_t,town_t,동읍면,동읍면,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,apt_t,apt_t,주택유형,주택유형,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,psu,psu,조사구번호,조사구번호,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,sex,sex,성별,성별,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,age,age,만나이,만나이,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,age_month,age_month,월령,월령,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,incm,incm,소득4분위수(개인),소득4분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ho_incm,ho_incm,소득4분위수(가구),소득4분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,incm5,incm5,소득5분위수(개인),소득5분위수(개인),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ho_incm5,ho_incm5,소득5분위수(가구),소득5분위수(가구),numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,edu,edu,교육수준 재분류 코드,교육수준 재분류 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,occp,occp,직업재분류 및 실업/비경제활동인구상태 코드,직업재분류 및 실업/비경제활동인구상태 코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,wt_hs,wt_hs,가구조사 가중치,가구조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,wt_itvex,wt_itvex,"건강설문,검진조사 가중치","건강설문,검진조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,wt_oe,wt_oe,구강검진검사 가중치,구강검진검사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,wt_ntr,wt_ntr,영양조사 가중치,영양조사 가중치,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,wt_tot,wt_tot,"건강설문,검진,영양조사 가중치","건강설문,검진,영양조사 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,wt_oent,wt_oent,"구강검진,영양 가중치","구강검진,영양 가중치",numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,kstrata,kstrata,분산추정 층,분산추정 층,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,cfam,cfam,가구원수,가구원수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,genertn,genertn,가구세대구성코드,가구세대구성코드,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,allownc,allownc,기초생활수급 여부,기초생활수급 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,house,house,주택소유여부,주택소유여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,live_t,live_t,주택형태,주택형태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ainc_unit1,ainc_unit1,가구총소득(개방형): 소득단위,가구총소득(개방형): 소득단위,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ainc_1,ainc_1,가구총소득(개방형): 소득액,가구총소득(개방형): 소득액,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ainc,ainc,월평균 가구총소득,월평균 가구총소득,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,marri_1,marri_1,결혼여부,결혼여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,marri_2,marri_2,결혼상태,결혼상태,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,fam_rela,fam_rela,가구주와의 관계,가구주와의 관계,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,tins,tins,건강보험종류,건강보험종류,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,npins,npins,민간의료보험가입여부,민간의료보험가입여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ID_F,id_f,아버지 아이디,아버지 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,ID_M,id_m,어머니 아이디,어머니 아이디,character,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,D_1_1,d_1_1,주관적 건강인지,주관적 건강인지,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,D_2_1,d_2_1,최근2주간 몸이 불편했던 경험 유무,최근2주간 몸이 불편했던 경험 유무,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,D_2_wk,d_2_wk,최근2주간 불편감일수,최근2주간 불편감일수,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI1_dg,di1_dg,고혈압 의사진단 여부,고혈압 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI1_ag,di1_ag,고혈압 진단시기,고혈압 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI1_pr,di1_pr,고혈압 현재 유병 여부,고혈압 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI1_pt,di1_pt,고혈압 치료,고혈압 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI1_2,di1_2,혈압조절제 복용,혈압조절제 복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI2_dg,di2_dg,이상지질혈증 의사진단 여부,이상지질혈증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI2_ag,di2_ag,이상지질혈증 진단시기,이상지질혈증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI2_pr,di2_pr,이상지질혈증 현재 유병 여부,이상지질혈증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI2_pt,di2_pt,이상지질혈증 치료,이상지질혈증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI2_2,di2_2,이상지질혈증 약복용,이상지질혈증 약복용,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI3_dg,di3_dg,뇌졸중 의사진단 여부,뇌졸중 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI3_ag,di3_ag,뇌졸중 진단시기,뇌졸중 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI3_pr,di3_pr,뇌졸중 현재 유병 여부,뇌졸중 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI3_pt,di3_pt,뇌졸중 치료,뇌졸중 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI3_2,di3_2,뇌졸중 후유증,뇌졸중 후유증,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI4_dg,di4_dg,심근경색증 또는 협심증 의사진단 여부,심근경색증 또는 협심증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI4_pr,di4_pr,심근경색증 또는 협심증 현재 유병 여부,심근경색증 또는 협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI4_pt,di4_pt,심근경색증 또는 협심증 치료,심근경색증 또는 협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI5_dg,di5_dg,심근경색증 의사진단 여부,심근경색증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI5_ag,di5_ag,심근경색증 진단시기,심근경색증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI5_pr,di5_pr,심근경색증 현재 유병 여부,심근경색증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI5_pt,di5_pt,심근경색증 치료,심근경색증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI6_dg,di6_dg,협심증 의사진단 여부,협심증 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI6_ag,di6_ag,협심증 진단시기,협심증 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI6_pr,di6_pr,협심증 현재 유병 여부,협심증 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DI6_pt,di6_pt,협심증 치료,협심증 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM1_dg,dm1_dg,관절염 의사진단 여부,관절염 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM1_pr,dm1_pr,관절염 현재 유병 여부,관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM1_pt,dm1_pt,관절염 치료,관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM2_dg,dm2_dg,골관절염 의사진단 여부,골관절염 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM2_ag,dm2_ag,골관절염 진단시기,골관절염 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM2_pr,dm2_pr,골관절염 현재 유병 여부,골관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM2_pt,dm2_pt,골관절염 치료,골관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM3_dg,dm3_dg,류마티스성 관절염 의사진단 여부,류마티스성 관절염 의사진단 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM3_ag,dm3_ag,류마티스성 관절염 진단시기,류마티스성 관절염 진단시기,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM3_pr,dm3_pr,류마티스성 관절염 현재 유병 여부,류마티스성 관절염 현재 유병 여부,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM3_pt,dm3_pt,류마티스성 관절염 치료,류마티스성 관절염 치료,numeric,read_as_sas7bdat
+C:/r/KNHANES_unzipped/HN21_ALL(SAS)/hn21_all.sas7bdat,hn21_all.sas7bdat,sas7bdat,DM4_dg,dm4_dg,골다공증 의사진단 여부,골다공증 의사진단 여부,numeric,read_as_sas7bdat

@@ -1,0 +1,7 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Cirrhosis || id:bbj-a-105,ebi-a-GCST90007526,bbj-a-105,NA,rs12140813,0.32852604275231534,0.43503734562666235,0.4501485166586722
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Cirrhosis || id:bbj-a-105,ebi-a-GCST90007526,bbj-a-105,NA,rs143384,0.5005528570070099,0.4639497474671353,0.28063473579438714
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Cirrhosis || id:bbj-a-105,ebi-a-GCST90007526,bbj-a-105,NA,rs34415150,-0.3625172735371903,0.3980597142295222,0.36244778171070546
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Cirrhosis || id:bbj-a-105,ebi-a-GCST90007526,bbj-a-105,NA,rs7624084,0.20805749302534307,0.5532417718012976,0.7068650447875977
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Cirrhosis || id:bbj-a-105,ebi-a-GCST90007526,bbj-a-105,NA,rs958685,0.3420856707219306,0.5358237935810398,0.5231941885830267
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Cirrhosis || id:bbj-a-105,ebi-a-GCST90007526,bbj-a-105,NA,All,0.2383811609295744,0.43749422944336275,0.5858371448135804

@@ -1,0 +1,7 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alanine aminotransferase || id:ukb-e-30620_CSA,ebi-a-GCST90007526,ukb-e-30620_CSA,NA,rs10952289,-0.05149150385411695,0.24400416403475447,0.8328660840478255
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alanine aminotransferase || id:ukb-e-30620_CSA,ebi-a-GCST90007526,ukb-e-30620_CSA,NA,rs143384,-0.04048785946471195,0.2908576510417952,0.8892908195633057
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alanine aminotransferase || id:ukb-e-30620_CSA,ebi-a-GCST90007526,ukb-e-30620_CSA,NA,rs185320691,0.02551951033001506,0.24063457927608883,0.9155419786147709
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alanine aminotransferase || id:ukb-e-30620_CSA,ebi-a-GCST90007526,ukb-e-30620_CSA,NA,rs7624084,0.20952607897464137,0.21031577687157188,0.3191310323795793
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alanine aminotransferase || id:ukb-e-30620_CSA,ebi-a-GCST90007526,ukb-e-30620_CSA,NA,rs958685,0.18274281248798763,0.24887074239933332,0.4627731986214563
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Alanine aminotransferase || id:ukb-e-30620_CSA,ebi-a-GCST90007526,ukb-e-30620_CSA,NA,All,0.06734769950689004,0.2202465945099577,0.7597697515865349

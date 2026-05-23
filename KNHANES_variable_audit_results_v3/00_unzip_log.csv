@@ -1,0 +1,10 @@
+zip_file,extract_dir,status,error
+C:/r/KNHANES/HN14_ALL(SAS).zip,C:/r/KNHANES_unzipped/HN14_ALL(SAS),success,NA
+C:/r/KNHANES/HN15_ALL(SAS).zip,C:/r/KNHANES_unzipped/HN15_ALL(SAS),success,NA
+C:/r/KNHANES/HN16_ALL(SAS).zip,C:/r/KNHANES_unzipped/HN16_ALL(SAS),success,NA
+C:/r/KNHANES/HN16_PAM.zip,C:/r/KNHANES_unzipped/HN16_PAM,failed,'<b1><b9><b9><ce>'多字节字符串有错误
+C:/r/KNHANES/HN17_ALL(SAS).zip,C:/r/KNHANES_unzipped/HN17_ALL(SAS),success,NA
+C:/r/KNHANES/HN18_ALL(SAS).zip,C:/r/KNHANES_unzipped/HN18_ALL(SAS),success,NA
+C:/r/KNHANES/HN19_ALL(SAS).zip,C:/r/KNHANES_unzipped/HN19_ALL(SAS),success,NA
+C:/r/KNHANES/HN20_ALL(SAS).zip,C:/r/KNHANES_unzipped/HN20_ALL(SAS),success,NA
+C:/r/KNHANES/HN21_ALL(SAS).zip,C:/r/KNHANES_unzipped/HN21_ALL(SAS),success,NA

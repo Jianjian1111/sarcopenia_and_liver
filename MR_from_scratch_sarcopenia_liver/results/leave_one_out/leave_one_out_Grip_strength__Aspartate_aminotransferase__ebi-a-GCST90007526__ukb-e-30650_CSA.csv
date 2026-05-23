@@ -1,0 +1,7 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Aspartate aminotransferase || id:ukb-e-30650_CSA,ebi-a-GCST90007526,ukb-e-30650_CSA,NA,rs10952289,-0.08330506512731435,0.2666434307397503,0.7547204279693855
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Aspartate aminotransferase || id:ukb-e-30650_CSA,ebi-a-GCST90007526,ukb-e-30650_CSA,NA,rs143384,0.198695981131579,0.29061251481876216,0.49415548531187553
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Aspartate aminotransferase || id:ukb-e-30650_CSA,ebi-a-GCST90007526,ukb-e-30650_CSA,NA,rs185320691,-0.036623105154648276,0.21374487309268247,0.8639562144722229
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Aspartate aminotransferase || id:ukb-e-30650_CSA,ebi-a-GCST90007526,ukb-e-30650_CSA,NA,rs7624084,-0.015563374464559809,0.29451385058773777,0.9578559748007435
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Aspartate aminotransferase || id:ukb-e-30650_CSA,ebi-a-GCST90007526,ukb-e-30650_CSA,NA,rs958685,0.16473080456444542,0.26406602478526525,0.5327429754665447
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Aspartate aminotransferase || id:ukb-e-30650_CSA,ebi-a-GCST90007526,ukb-e-30650_CSA,NA,All,0.03737232874880178,0.23611311156437323,0.874235014334441

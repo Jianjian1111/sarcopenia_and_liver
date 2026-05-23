@@ -1,0 +1,19 @@
+role,trait_group,trait_name,id,priority,outcome_type,sample_overlap_flag,notes,selected_trait_from_opengwas,selection_mode
+exposure,muscle_mass,Appendicular lean mass,ebi-a-GCST90000025,primary,,possible_UKB,Muscle mass proxy.,Appendicular lean mass,auto_top_scored
+exposure,muscle_mass,Fat-free mass,ukb-e-23121_CSA,secondary,,possible_UKB,Sensitivity muscle-mass proxy.,Arm fat-free mass (right),auto_top_scored
+exposure,muscle_strength,Grip strength,ebi-a-GCST90007526,primary,,possible_UKB,Muscle strength proxy; not clinical sarcopenia.,Low hand grip strength (60 years and older) (EWGSOP),auto_top_scored
+exposure,physical_performance,Walking pace,ukb-e-924_AFR,secondary,,possible_UKB,Physical performance proxy.,Usual walking pace,auto_top_scored
+mvmr_covariate,adiposity,BMI,ieu-a-2,covariate,,possible_UKB,Main MVMR covariate.,Type 2 diabetes (adjusted for BMI),manual_override
+mvmr_covariate,diabetes,Type 2 diabetes,ebi-a-GCST006867,covariate,,prefer_non_UKB,MVMR covariate.,Type 2 diabetes,auto_top_scored
+mvmr_covariate,lipids,HDL cholesterol,ukb-e-30760_CSA,covariate,,possible_UKB,MVMR lipid covariate.,HDL cholesterol,auto_top_scored
+mvmr_covariate,lipids,LDL cholesterol,ieu-b-110,covariate,,possible_UKB,MVMR lipid covariate.,LDL cholesterol,auto_top_scored
+mvmr_covariate,lipids,Triglycerides,ukb-e-30870_CSA,covariate,,possible_UKB,MVMR lipid covariate.,Triglycerides,auto_top_scored
+outcome,cancer_exploratory,Hepatocellular carcinoma,ieu-b-4953,exploratory,binary,prefer_non_UKB,Exploratory only.,hepatocellular carcinoma,manual_override
+outcome,cancer_exploratory,Liver and intrahepatic bile duct cancer,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,exploratory,binary,prefer_non_UKB,Broad cancer endpoint; not pure HCC.,Malignant neoplasm of liver and intrahepatic bile ducts (all cancers excluded),auto_top_scored
+outcome,fibrosis_cirrhosis_secondary,Liver cirrhosis,bbj-a-105,secondary,binary,prefer_non_UKB,Secondary progression phenotype.,Cirrhosis,auto_top_scored
+outcome,fibrosis_cirrhosis_secondary,Liver fibrosis,ebi-a-GCST90018908,secondary,binary,prefer_non_UKB,Secondary progression phenotype.,Pulmonary fibrosis,auto_top_scored
+outcome,liver_enzyme_primary,Alanine aminotransferase,ukb-e-30620_CSA,primary,continuous,possible_UKB,Primary liver enzyme.,Alanine aminotransferase,auto_top_scored
+outcome,liver_enzyme_primary,Alkaline phosphatase,ukb-e-30610_CSA,primary,continuous,possible_UKB,Primary cholestatic enzyme.,Alkaline phosphatase,auto_top_scored
+outcome,liver_enzyme_primary,Aspartate aminotransferase,ukb-e-30650_CSA,primary,continuous,possible_UKB,Primary liver enzyme.,Aspartate aminotransferase,auto_top_scored
+outcome,liver_enzyme_primary,Gamma-glutamyl transferase,ukb-e-30730_CSA,primary,continuous,possible_UKB,Primary metabolic/cholestatic liver enzyme.,Gamma glutamyltransferase,auto_top_scored
+outcome,steatosis_primary,NAFLD,ebi-a-GCST90091033,primary,binary,prefer_non_UKB,Primary steatosis phenotype.,Nonalcoholic fatty liver disease,auto_top_scored

@@ -1,0 +1,36 @@
+Exposure,Outcome,OR (95% CI),P value,FDR,FDR < 0.05
+Low grip strength (AWGS 2019),AST/ALT > 1,"1.42 (1.25, 1.61)",7.59e-08,4.56e-07,Yes
+Low grip strength (AWGS 2019),"AST/ALT ratio, Q4","1.80 (1.61, 2.01)",2.22e-23,3.99e-22,Yes
+Low grip strength (AWGS 2019),FIB-4 ≥ 2.67,"1.17 (0.98, 1.40)",0.076,0.124,No
+Low grip strength (AWGS 2019),HSI > 36,"0.86 (0.75, 0.97)",0.019,0.049,Yes
+Low grip strength (AWGS 2019),Hepatocellular injury,"0.92 (0.79, 1.07)",0.286,0.368,No
+Low grip strength (AWGS 2019),High ALT,"0.88 (0.73, 1.05)",0.160,0.222,No
+Low grip strength (AWGS 2019),High AST,"0.99 (0.83, 1.18)",0.909,0.909,No
+Low grip strength (Chinese guideline 2026),AST/ALT > 1,"1.12 (1.00, 1.25)",0.048,0.086,No
+Low grip strength (Chinese guideline 2026),"AST/ALT ratio, Q4","1.44 (1.30, 1.60)",1.39e-11,1.25e-10,Yes
+Low grip strength (Chinese guideline 2026),FIB-4 ≥ 2.67,"1.22 (1.01, 1.46)",0.034,0.077,No
+Low grip strength (Chinese guideline 2026),HSI > 36,"0.84 (0.75, 0.95)",0.005,0.017,Yes
+Low grip strength (Chinese guideline 2026),Hepatocellular injury,"1.04 (0.91, 1.19)",0.574,0.645,No
+Low grip strength (Chinese guideline 2026),High ALT,"0.98 (0.82, 1.16)",0.782,0.828,No
+Low grip strength (Chinese guideline 2026),High AST,"1.14 (0.98, 1.33)",0.093,0.139,No
+Lower maximum grip strength (per SD),AST/ALT > 1,"1.36 (1.29, 1.44)",1.23e-29,1.95e-29,Yes
+Lower maximum grip strength (per SD),"AST/ALT ratio, Q4","1.60 (1.50, 1.70)",1.95e-44,4.06e-44,Yes
+Lower maximum grip strength (per SD),FIB-4 ≥ 2.67,"1.30 (1.12, 1.50)",5.22e-04,6.41e-04,Yes
+Lower maximum grip strength (per SD),HSI > 36,"0.64 (0.60, 0.68)",1.05e-44,2.37e-44,Yes
+Lower maximum grip strength (per SD),Hepatocellular injury,"0.88 (0.82, 0.94)",2.11e-04,2.72e-04,Yes
+Lower maximum grip strength (per SD),High ALT,"0.83 (0.76, 0.90)",4.03e-06,5.44e-06,Yes
+Lower maximum grip strength (per SD),High AST,"0.95 (0.88, 1.03)",0.216,0.233,No
+Lower relative grip/BMI (per SD),AST/ALT > 1,"0.58 (0.56, 0.61)",2.96e-80,1.60e-79,Yes
+Lower relative grip/BMI (per SD),"AST/ALT ratio, Q4","0.70 (0.66, 0.74)",6.48e-36,1.09e-35,Yes
+Lower relative grip/BMI (per SD),FIB-4 ≥ 2.67,"1.00 (0.87, 1.14)",0.967,0.967,No
+Lower relative grip/BMI (per SD),HSI > 36,"3.86 (3.62, 4.12)",1.03e-219,1.39e-218,Yes
+Lower relative grip/BMI (per SD),Hepatocellular injury,"1.77 (1.65, 1.88)",1.46e-57,3.93e-57,Yes
+Lower relative grip/BMI (per SD),High ALT,"2.12 (1.97, 2.29)",7.52e-76,3.38e-75,Yes
+Lower relative grip/BMI (per SD),High AST,"1.63 (1.52, 1.76)",1.87e-36,3.37e-36,Yes
+Lower relative grip/weight (per SD),AST/ALT > 1,"0.61 (0.59, 0.64)",2.54e-92,2.28e-91,Yes
+Lower relative grip/weight (per SD),"AST/ALT ratio, Q4","0.72 (0.69, 0.75)",8.99e-46,2.21e-45,Yes
+Lower relative grip/weight (per SD),FIB-4 ≥ 2.67,"1.03 (0.92, 1.15)",0.603,0.626,No
+Lower relative grip/weight (per SD),HSI > 36,"3.31 (3.14, 3.49)",1.96e-236,5.29e-235,Yes
+Lower relative grip/weight (per SD),Hepatocellular injury,"1.65 (1.57, 1.75)",7.17e-63,2.15e-62,Yes
+Lower relative grip/weight (per SD),High ALT,"1.94 (1.83, 2.06)",2.37e-82,1.60e-81,Yes
+Lower relative grip/weight (per SD),High AST,"1.54 (1.44, 1.64)",4.15e-38,8.01e-38,Yes

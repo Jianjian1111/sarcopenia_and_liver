@@ -1,0 +1,15 @@
+KNHANES 2014-2019 handgrip-liver validation completed.
+
+Important interpretation notes:
+1. This dataset contains ALT, AST and platelet, but no GGT or ALP based on the current audit.
+2. Therefore, this KNHANES script does not reproduce NHANES metabolic/cholestatic injury.
+3. The primary KNHANES validation outcomes are hepatocellular injury, HSI-defined NAFLD risk, FIB-4 fibrosis risk and AST/ALT ratio.
+4. For HSI, Model 2 should be treated as the main model because BMI and diabetes are components of HSI.
+5. Model 3 is useful for robustness but may be over-adjusted for HSI-related outcomes.
+
+First inspect:
+  04_sample_counts.csv
+  05_binary_grip_exposure_binary_liver_outcomes_OR.csv
+  06_continuous_grip_burden_binary_liver_outcomes_OR.csv
+  07_grip_exposures_continuous_liver_metabolic_outcomes_beta.csv
+  08_sex_stratified_primary_results_OR.csv

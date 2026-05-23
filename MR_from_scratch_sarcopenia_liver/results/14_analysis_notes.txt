@@ -1,0 +1,26 @@
+From-scratch MR pipeline completed.
+
+Interpretation rules:
+1. Exposures are sarcopenia-related traits, not clinical sarcopenia.
+2. Primary outcomes: liver enzymes and NAFLD/steatosis.
+3. Secondary outcomes: fibrosis/cirrhosis.
+4. Exploratory outcomes: HCC or broad liver cancer endpoints.
+5. Main evidence table: 10_UVMR_IVW_Steiger_filtered_FDR_evidence_table.csv.
+6. Manuscript table: 11_UVMR_main_results_for_manuscript.csv.
+7. Check instrument quality in 04_instrument_QC_summary.csv before interpreting.
+8. Results involving likely UKB exposure + UKB outcome should be discussed as having potential sample-overlap risk.
+9. Results that lose signal after MVMR adjustment may be adiposity- or diabetes-mediated/confounded.
+
+Key output files:
+01_OpenGWAS_candidate_IDs.csv
+02_selected_GWAS_IDs_auto.csv
+03_OpenGWAS_ID_check.csv
+04_instrument_QC_summary.csv
+05_UVMR_all_methods.csv
+06_UVMR_heterogeneity.csv
+07_UVMR_Egger_intercept.csv
+08_UVMR_MRPRESSO.csv
+09_UVMR_Steiger_summary.csv
+10_UVMR_IVW_Steiger_filtered_FDR_evidence_table.csv
+11_UVMR_main_results_for_manuscript.csv
+12_MVMR_results.csv

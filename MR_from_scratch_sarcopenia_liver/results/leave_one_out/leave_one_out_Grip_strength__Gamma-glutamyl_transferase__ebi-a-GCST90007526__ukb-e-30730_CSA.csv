@@ -1,0 +1,7 @@
+exposure,outcome,id.exposure,id.outcome,samplesize,SNP,b,se,p
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Gamma glutamyltransferase || id:ukb-e-30730_CSA,ebi-a-GCST90007526,ukb-e-30730_CSA,NA,rs10952289,-0.10364816527144524,0.2201570538661455,0.6377893248291563
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Gamma glutamyltransferase || id:ukb-e-30730_CSA,ebi-a-GCST90007526,ukb-e-30730_CSA,NA,rs143384,0.061316645347508386,0.27203161617164867,0.8216660554922398
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Gamma glutamyltransferase || id:ukb-e-30730_CSA,ebi-a-GCST90007526,ukb-e-30730_CSA,NA,rs185320691,-0.06975294810246774,0.15633740323612502,0.6554749648449422
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Gamma glutamyltransferase || id:ukb-e-30730_CSA,ebi-a-GCST90007526,ukb-e-30730_CSA,NA,rs7624084,0.033420905958458424,0.2499206176386738,0.89361917693853
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Gamma glutamyltransferase || id:ukb-e-30730_CSA,ebi-a-GCST90007526,ukb-e-30730_CSA,NA,rs958685,0.10904120728854044,0.22044392865167775,0.6208516275740676
+Low hand grip strength (60 years and older) (EWGSOP) || id:ebi-a-GCST90007526,Gamma glutamyltransferase || id:ukb-e-30730_CSA,ebi-a-GCST90007526,ukb-e-30730_CSA,NA,All,0.0014961701768835742,0.19765197866667086,0.993960294797077

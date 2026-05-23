@@ -1,0 +1,37 @@
+exposure_name_config,outcome_name_config,exposure_id_config,outcome_id_config,exposure_group_config,outcome_group_config,outcome_priority,n_instruments_raw,n_harmonised,n_steiger,mean_F,min_F,n_F_lt10,n_steiger_wrong,status
+Appendicular lean mass,Hepatocellular carcinoma,ebi-a-GCST90000025,ieu-b-4953,muscle_mass,cancer_exploratory,exploratory,687,501,501,101.00043078218056,28.84087791495199,0,0,success
+Appendicular lean mass,Liver and intrahepatic bile duct cancer,ebi-a-GCST90000025,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,muscle_mass,cancer_exploratory,exploratory,687,566,566,98.81012971689172,28.84087791495199,0,0,success
+Appendicular lean mass,Liver cirrhosis,ebi-a-GCST90000025,bbj-a-105,muscle_mass,fibrosis_cirrhosis_secondary,secondary,687,359,359,101.85926379568387,29.7025,0,0,success
+Appendicular lean mass,Liver fibrosis,ebi-a-GCST90000025,ebi-a-GCST90018908,muscle_mass,fibrosis_cirrhosis_secondary,secondary,687,640,640,97.20730282576419,28.84087791495199,0,0,success
+Appendicular lean mass,Alanine aminotransferase,ebi-a-GCST90000025,ukb-e-30620_CSA,muscle_mass,liver_enzyme_primary,primary,687,176,176,111.27046168661202,29.160000000000004,0,0,success
+Appendicular lean mass,Alkaline phosphatase,ebi-a-GCST90000025,ukb-e-30610_CSA,muscle_mass,liver_enzyme_primary,primary,687,176,176,111.27046168661202,29.160000000000004,0,0,success
+Appendicular lean mass,Aspartate aminotransferase,ebi-a-GCST90000025,ukb-e-30650_CSA,muscle_mass,liver_enzyme_primary,primary,687,176,176,111.27046168661202,29.160000000000004,0,0,success
+Appendicular lean mass,Gamma-glutamyl transferase,ebi-a-GCST90000025,ukb-e-30730_CSA,muscle_mass,liver_enzyme_primary,primary,687,176,176,111.27046168661202,29.160000000000004,0,0,success
+Appendicular lean mass,NAFLD,ebi-a-GCST90000025,ebi-a-GCST90091033,muscle_mass,steatosis_primary,primary,687,506,506,100.16257977127556,28.84087791495199,0,0,success
+Fat-free mass,Hepatocellular carcinoma,ukb-e-23121_CSA,ieu-b-4953,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Fat-free mass,Liver and intrahepatic bile duct cancer,ukb-e-23121_CSA,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Fat-free mass,Liver cirrhosis,ukb-e-23121_CSA,bbj-a-105,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Fat-free mass,Liver fibrosis,ukb-e-23121_CSA,ebi-a-GCST90018908,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Fat-free mass,Alanine aminotransferase,ukb-e-23121_CSA,ukb-e-30620_CSA,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Fat-free mass,Alkaline phosphatase,ukb-e-23121_CSA,ukb-e-30610_CSA,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Fat-free mass,Aspartate aminotransferase,ukb-e-23121_CSA,ukb-e-30650_CSA,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Fat-free mass,Gamma-glutamyl transferase,ukb-e-23121_CSA,ukb-e-30730_CSA,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Fat-free mass,NAFLD,ukb-e-23121_CSA,ebi-a-GCST90091033,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Grip strength,Hepatocellular carcinoma,ebi-a-GCST90007526,ieu-b-4953,muscle_strength,cancer_exploratory,exploratory,17,13,13,40.42038240376881,29.551946582163875,0,0,success
+Grip strength,Liver and intrahepatic bile duct cancer,ebi-a-GCST90007526,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,muscle_strength,cancer_exploratory,exploratory,17,15,15,39.88836390837368,29.551946582163875,0,0,success
+Grip strength,Liver cirrhosis,ebi-a-GCST90007526,bbj-a-105,muscle_strength,fibrosis_cirrhosis_secondary,secondary,17,5,5,44.0116952957797,29.551946582163875,0,0,success
+Grip strength,Liver fibrosis,ebi-a-GCST90007526,ebi-a-GCST90018908,muscle_strength,fibrosis_cirrhosis_secondary,secondary,17,16,16,39.83942366081641,29.551946582163875,0,0,success
+Grip strength,Alanine aminotransferase,ebi-a-GCST90007526,ukb-e-30620_CSA,muscle_strength,liver_enzyme_primary,primary,17,5,5,37.983229022587885,31.102071005917157,0,0,success
+Grip strength,Alkaline phosphatase,ebi-a-GCST90007526,ukb-e-30610_CSA,muscle_strength,liver_enzyme_primary,primary,17,5,5,37.983229022587885,31.102071005917157,0,0,success
+Grip strength,Aspartate aminotransferase,ebi-a-GCST90007526,ukb-e-30650_CSA,muscle_strength,liver_enzyme_primary,primary,17,5,5,37.983229022587885,31.102071005917157,0,0,success
+Grip strength,Gamma-glutamyl transferase,ebi-a-GCST90007526,ukb-e-30730_CSA,muscle_strength,liver_enzyme_primary,primary,17,5,5,37.983229022587885,31.102071005917157,0,0,success
+Grip strength,NAFLD,ebi-a-GCST90007526,ebi-a-GCST90091033,muscle_strength,steatosis_primary,primary,17,11,11,38.248288205810375,29.551946582163875,0,0,success
+Walking pace,Hepatocellular carcinoma,ukb-e-924_AFR,ieu-b-4953,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Walking pace,Liver and intrahepatic bile duct cancer,ukb-e-924_AFR,finn-b-C3_LIVER_INTRAHEPATIC_BILE_DUCTS_EXALLC,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Walking pace,Liver cirrhosis,ukb-e-924_AFR,bbj-a-105,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Walking pace,Liver fibrosis,ukb-e-924_AFR,ebi-a-GCST90018908,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Walking pace,Alanine aminotransferase,ukb-e-924_AFR,ukb-e-30620_CSA,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Walking pace,Alkaline phosphatase,ukb-e-924_AFR,ukb-e-30610_CSA,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Walking pace,Aspartate aminotransferase,ukb-e-924_AFR,ukb-e-30650_CSA,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Walking pace,Gamma-glutamyl transferase,ukb-e-924_AFR,ukb-e-30730_CSA,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
+Walking pace,NAFLD,ukb-e-924_AFR,ebi-a-GCST90091033,NA,NA,NA,0,0,0,NA,NA,NA,NA,no instruments
